@@ -1,5 +1,5 @@
 ﻿Panel_markerID,Marker_ID,Chr,Pos,Ref,Alt,Type,Indel_pos,Comments,Category,Mb_Region,Ref_category,ReferenceGenome,Amplicon_VariantPos,Amplicon_Ref,Amplicon_Alt,Hit_chr,Hit_start,Hit_end
-AGL11Exon7_000000071,AGL11Exon7_000000071,AGL11Exon7,71,G,T,SNP,,genic,QTL,,nonRef,20240812-nonRef_sequences_forDArT.fa,100,C,A,chr18,30306412,30306520
+AGL11Exon7_000000109,AGL11Exon7_000000109,AGL11Exon7,109,C,A,SNP,,genic,QTL,,nonRef,20240812-nonRef_sequences_forDArT.fa,63,G,T,chr18,30306412,30306520
 hap1_chr9_994625-995983_1080-1380_000000140,hap1_chr9_994625-995983_1080-1380_000000140,hap1_chr9_994625-995983_1080-1380,140,C,T,SNP,,,QTL,,nonRef,20240812-nonRef_sequences_forDArT.fa,60,G,A,chr09,1042047,1042137
 Male_Cab2F_049_253572_site77,Male_Cab2F_049_253572_000000077,Male_Cab2F_049_253572,77,A,G,SNP,,,QTL,,nonRef,20240812-nonRef_sequences_forDArT.fa,53,T,C,chr02,4802007,4802115
 Muscat_CM_000000127,Muscat_CM_000000127,Muscat_CM,127,T,C,SNP,,,QTL,,nonRef,20240812-nonRef_sequences_forDArT.fa,61,A,G,chr05,3852033,3852141
