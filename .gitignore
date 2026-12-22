@@ -13,3 +13,15 @@
 data/ref
 notes
 data/rhAmpSeq
+# BLAST index files (rebuilt by HapApp)
+*.nhr
+*.nin
+*.nsq
+*.nal
+*.ndb
+*.not
+*.ntf
+*.nto
+*.njs
+*.nos
+*.nog
