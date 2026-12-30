@@ -49,3 +49,10 @@ keep_alleles = set(a.loc[a.recommended_use == "keep", "AlleleID"])
 - `best_site` (chrom:start-end:strand), `best_site_is_target`, `best_edits`: best genome site and its edits.
 - `offtarget_arms_could_bind`, `offtarget_min_arm_edits`: probe-arm check at the competing site.
 - `gapfill_len`: length of the gap-fill placed (probe arms removed).
+- `progeny_call`: how the allele is inherited in this study's mapping progeny (run grape_DG25_all_tags_MADC_flipRefAlt_snpID_rename_inherit_20261230-014226): `consistent` with one locus,
+  `paralog_like` (an extra copy beyond the ploidy), `excess_tied`, `non_mendelian`, or `uninformative` (absent from the family,
+  too rare or too few progeny). Empty when the panel has no family.
+- `progeny_paralog_like`: `progeny_call` is `paralog_like`. A sensitivity flag: `recommended_use` does not take it into account,
+  because one family can also show distorted segregation for other reasons. For a stricter set, drop the kept alleles that have
+  it and are not Ref or Alt. On a Ref or Alt allele it says that the marker carries an extra copy in that family: check the
+  marker, do not drop the allele.
