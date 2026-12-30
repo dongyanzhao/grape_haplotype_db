@@ -32,6 +32,8 @@ keep_alleles = set(a.loc[a.recommended_use == "keep", "AlleleID"])
 - `mixed_locus`: the marker's own Ref or Alt is paralog or tied where the arms bind (<= 2 edits per arm).
 - `mixed_locus_exact`: as `mixed_locus`, with 0 arm edits at the other copy; only these are excluded.
 - `design_duplicated`: the design sequence occurs more than once in the genome (annotation only; not excluded by itself).
+- `haplotig_one_locus` (hop): the marker's single off-target site is the other haplotype of the target in the reference
+  (segregation in Cascade progeny); such a marker is not excluded as a mixed locus.
 - `target_from_best_hit`: marker not on the reference; target = the design's best hit.
 - `target_chrom`, `target_start`, `target_end`: target locus. `alleles`, `share_allelic`: non-Ref/Alt alleles and the
   share placed at the marker. `design_copies` (when present): other genome sites matching the Ref design; describes
@@ -42,6 +44,8 @@ keep_alleles = set(a.loc[a.recommended_use == "keep", "AlleleID"])
   site elsewhere, arms could not bind), tied_arms_bind, tied_no_arm_site, no_hit, too_short, not_placed.
 - `recommended_use`: `keep` (allelic), `remove` (paralog, offtarget_no_arm_site), `sensitivity` (tied),
   `unplaced` (no_hit, too_short, not_placed), `marker_excluded`.
+- `haplotig_site` (hop): all off-target best sites of the allele are at its marker's haplotig site; such alleles are
+  `keep` whatever their call.
 - `best_site` (chrom:start-end:strand), `best_site_is_target`, `best_edits`: best genome site and its edits.
 - `offtarget_arms_could_bind`, `offtarget_min_arm_edits`: probe-arm check at the competing site.
 - `gapfill_len`: length of the gap-fill placed (probe arms removed).
