@@ -5,9 +5,9 @@ Male_YABBY_Cab2F_049_250081_000000053,keep,,False,none,0,0.0,175.0,True,,False,F
 Muscat_CM_000000127,keep,,False,none,0,0.0,178.0,True,,False,False,False,True,chr05,3852033,3852141,242,1.0,False,
 P1_apt3_7641402_1002_VariantMasked_000000112,keep,,False,none,0,0.0,177.0,True,,False,False,False,False,,,,119,0.0,False,
 REN11_Chr15__13469156-13469266_000000056,keep,,False,none,0,0.0,178.0,True,,False,False,False,True,chr15,13469145,13469253,188,1.0,False,
-REN11_Chr15__13735991-13736101_000000056,exclude,multicopy,True,samples_only,1,0.4261,176.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,True,chr15,13735938,13736045,191,0.827,False,
+REN11_Chr15__13735991-13736101_000000056,exclude,multicopy,True,samples_only,1,0.4261,176.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,True,chr15,13735938,13736045,191,0.827,False,
 REN12_Chr13__25250524-25250634_000000056,keep,,False,none,0,0.0282,177.0,True,,False,False,False,True,chr13,25250507,25250615,272,1.0,False,
-REN39_Chr15__2434436-2434546_000000056,exclude,multicopy;mixed_locus,True,samples_only,1,0.4382,178.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),True,True,False,True,chr15,2434405,2434513,232,0.267,False,
+REN39_Chr15__2434436-2434546_000000056,exclude,multicopy;mixed_locus,True,samples_only,1,0.4382,178.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),True,True,False,True,chr15,2434405,2434513,232,0.259,False,
 REN39_Chr15__746447-746557_000000056,keep,,False,none,0,0.0171,175.0,True,,False,False,False,True,chr15,746463,746571,166,1.0,False,
 REN39_Chr15__9567274-9567384_000000056,keep,,False,none,0,0.2081,149.0,True,,False,False,False,True,chr15,9567319,9567426,30,1.0,False,
 REN4_PsGc31_908942_000000159,keep,,False,none,0,0.0,175.0,True,,False,False,False,True,chr18,32853122,32853230,140,1.0,False,
@@ -19,8 +19,8 @@ RPV3_dir_chr18_29426205-29426916_000000056,keep,,False,none,0,,0.0,False,,False,
 RPV3_dir_chr18_29445344-29445471_000000063,keep,,False,none,0,0.0,176.0,True,,False,False,False,True,chr18,29445373,29445481,63,1.0,False,
 RUN1_chr12__18369459_100_000000060,keep,,False,none,0,0.1221,172.0,True,,False,False,False,True,chr12,18369509,18369617,33,1.0,False,
 RUN1_chr12__18378295_100_000000050,keep,,False,none,0,,0.0,False,,False,False,False,True,chr12,18378316,18378424,168,1.0,False,
-ScLoKvP_762_RUN1_49721_000000163,exclude,multicopy,True,samples_only,3,0.3374,163.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,True,chr12,18155166,18155273,641,0.871,False,
-ScLoKvP_762_RUN1_50011_000000158,exclude,multicopy,True,samples_only,2,0.3473,167.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,True,True,chr12,17996363,17996471,586,0.773,False,
+ScLoKvP_762_RUN1_49721_000000163,exclude,multicopy,True,samples_only,3,0.3374,163.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,True,chr12,18155166,18155273,641,0.871,False,
+ScLoKvP_762_RUN1_50011_000000158,exclude,multicopy,True,samples_only,2,0.3473,167.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,True,True,chr12,17996363,17996471,586,0.773,False,
 TA_1_7636634_1002_VariantMasked_000000058,keep,,False,none,0,,0.0,False,,False,False,False,True,chr02,4968226,4968334,50,1.0,False,
 TA_1_7639706_1002_VariantMasked_000000129,keep,,False,none,0,0.0,103.0,True,,False,False,False,True,chr00,24768179,24768281,16,1.0,False,
 TA_1_7644532_1002_VariantMasked_000000121,keep,,False,none,0,0.0,178.0,True,,False,False,False,False,,,,102,0.0,False,
@@ -51,7 +51,7 @@ chr01_001400565,keep,,False,none,0,0.0,137.0,True,,False,False,False,False,chr01
 chr01_001686544,keep,,False,none,0,0.0,81.0,True,,False,False,False,False,chr01,1686371,1686620,13,1.0,False,0
 chr01_001888251,keep,,False,none,0,0.0,101.0,True,,False,False,False,False,chr01,1888027,1888276,23,1.0,False,0
 chr01_001931785,keep,,False,none,0,0.0,99.0,True,,False,False,False,False,chr01,1931683,1931932,25,1.0,False,0
-chr01_001999547,exclude,multicopy,True,samples_only,0,0.2521,119.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr01,1999368,1999617,38,1.0,False,0
+chr01_001999547,exclude,multicopy,True,samples_only,0,0.2521,119.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr01,1999368,1999617,38,1.0,False,0
 chr01_002306205,keep,,False,none,0,0.0,66.0,True,,False,False,False,False,chr01,2306009,2306258,12,1.0,False,0
 chr01_002425030,keep,,False,none,0,0.0,21.0,False,,False,False,False,False,chr01,2424996,2425245,6,1.0,False,0
 chr01_002555299,keep,,False,none,0,0.0,78.0,True,,False,False,False,False,chr01,2555156,2555405,35,1.0,False,0
@@ -110,10 +110,10 @@ chr01_008777656,keep,,False,none,0,0.0,63.0,True,,False,False,False,False,chr01,
 chr01_009063579,keep,,False,none,0,0.0,58.0,True,,False,False,False,False,chr01,9063556,9063805,6,1.0,False,0
 chr01_009132921,keep,,False,none,0,0.0,61.0,True,,False,False,False,False,chr01,9132767,9133016,12,1.0,False,0
 chr01_009253793,keep,,False,none,0,0.0,108.0,True,,False,False,False,False,chr01,9253741,9253990,26,1.0,False,0
-chr01_009254260,exclude,multicopy,True,samples_only,1,0.5106,141.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr01,9254164,9254413,46,0.587,False,2
+chr01_009254260,exclude,multicopy,True,samples_only,1,0.5106,141.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr01,9254164,9254413,46,0.587,False,2
 chr01_009317619,keep,,False,none,0,0.0,94.0,True,,False,False,False,False,chr01,9317460,9317709,22,1.0,False,0
 chr01_009868930,keep,,False,none,0,0.0,118.0,True,,False,False,False,False,chr01,9868830,9869079,14,1.0,False,0
-chr01_009990104,exclude,multicopy,True,both,19,0.6667,84.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr01,9989937,9990186,74,0.0,False,195
+chr01_009990104,exclude,multicopy,True,both,19,0.6667,84.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr01,9989937,9990186,74,0.0,False,195
 chr01_009997909,keep,,False,none,0,0.0,128.0,True,,False,False,False,False,chr01,9997699,9997948,21,1.0,False,0
 chr01_010027960,keep,,False,none,0,0.0,75.0,True,,False,False,False,False,chr01,10027773,10028022,11,1.0,False,0
 chr01_010337561,keep,,False,none,0,0.0,105.0,True,,False,False,False,False,chr01,10337489,10337738,13,1.0,False,0
@@ -151,7 +151,7 @@ chr01_016640109,keep,,False,none,0,0.0,123.0,True,,False,False,False,False,chr01
 chr01_016657949,keep,,False,none,0,0.0,102.0,True,,False,False,False,False,chr01,16657806,16658055,8,1.0,False,0
 chr01_016918353,keep,,False,none,0,0.0073,137.0,True,,False,False,False,False,chr01,16918132,16918381,18,1.0,False,0
 chr01_016952534,keep,,False,none,0,0.0,154.0,True,,False,False,False,False,chr01,16952322,16952571,22,1.0,False,0
-chr01_017385338,exclude,multicopy,True,both,6,0.4597,124.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr01,17385122,17385371,57,0.333,False,1
+chr01_017385338,exclude,multicopy,True,both,6,0.4597,124.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr01,17385122,17385371,57,0.333,False,1
 chr01_017642188,keep,,False,none,0,0.0,43.0,False,,False,False,False,False,chr01,17642017,17642266,18,1.0,False,0
 chr01_017673718,keep,,False,none,0,0.0,140.0,True,,False,False,False,False,chr01,17673647,17673896,21,1.0,False,0
 chr01_017749671,keep,,False,none,0,0.0,100.0,True,,False,False,False,False,chr01,17749629,17749878,17,1.0,False,0
@@ -176,9 +176,9 @@ chr01_020407337,keep,,False,none,0,0.0,80.0,True,,False,False,False,False,chr01,
 chr01_020614501,keep,,False,none,0,0.0,126.0,True,,False,False,False,False,chr01,20614473,20614722,15,1.0,False,0
 chr01_020624760,keep,,False,none,0,0.0,55.0,True,,False,False,False,False,chr01,20624603,20624852,16,1.0,False,12
 chr01_020855213,keep,,False,none,0,0.0,86.0,True,,False,False,False,False,chr01,20855053,20855302,14,1.0,False,0
-chr01_020914350,exclude,multicopy,True,samples_only,2,0.5333,150.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr01,20914163,20914412,51,0.608,False,2
+chr01_020914350,exclude,multicopy,True,samples_only,2,0.5333,150.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr01,20914163,20914412,51,0.608,False,2
 chr01_020986109,keep,,False,none,0,0.0,85.0,True,,False,False,False,False,chr01,20986056,20986305,16,1.0,False,0
-chr01_021076152,exclude,multicopy,True,samples_only,1,0.4408,152.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr01,21076086,21076335,28,0.607,False,1
+chr01_021076152,exclude,multicopy,True,samples_only,1,0.4408,152.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr01,21076086,21076335,28,0.607,False,1
 chr01_021087753,keep,,False,none,0,0.0,59.0,True,,False,False,False,False,chr01,21087668,21087917,19,0.789,False,0
 chr01_021263031,keep,,False,none,0,0.0,68.0,True,,False,False,False,False,chr01,21262970,21263219,31,1.0,False,0
 chr01_021282451,keep,,False,none,3,0.0556,108.0,True,,False,False,False,False,chr01,21282369,21282618,15,0.733,False,0
@@ -226,7 +226,7 @@ chr02_003271357,keep,,False,none,0,0.0,47.0,False,,False,False,False,False,chr02
 chr02_003306700,keep,,False,none,0,0.0,39.0,False,,False,False,False,False,chr02,3306540,3306789,17,1.0,False,0
 chr02_003371232,keep,,False,none,0,,0.0,False,,False,False,False,False,chr02,3371134,3371383,15,1.0,False,0
 chr02_003475032,keep,,False,none,0,0.0,93.0,True,,False,False,False,False,chr02,3474947,3475196,27,1.0,False,0
-chr02_003629064,exclude,multicopy,True,samples_only,0,0.5593,59.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr02,3628981,3629230,24,1.0,False,1
+chr02_003629064,exclude,multicopy,True,samples_only,0,0.5593,59.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr02,3628981,3629230,24,1.0,False,1
 chr02_003665171,keep,,False,none,0,0.0,100.0,True,,False,False,False,False,chr02,3665109,3665358,22,1.0,False,0
 chr02_003673496,keep,,False,none,0,0.0,140.0,True,,False,False,False,False,chr02,3673355,3673604,34,1.0,False,0
 chr02_003959532,keep,,False,none,0,0.1867,75.0,True,,False,False,False,False,chr02,3959341,3959590,14,1.0,False,0
@@ -257,7 +257,7 @@ chr02_007218205,keep,,False,none,1,0.0,49.0,False,,False,False,False,False,chr02
 chr02_007271339,keep,,False,none,0,0.0,155.0,True,,False,False,False,False,chr02,7271188,7271437,37,1.0,False,0
 chr02_007450951,keep,,False,none,0,0.0,131.0,True,,False,False,False,False,chr02,7450751,7451000,21,1.0,False,0
 chr02_007745856,keep,,False,none,0,0.0,108.0,True,,False,False,False,False,chr02,7745691,7745940,16,1.0,False,0
-chr02_007831956,exclude,multicopy,True,samples_only,1,0.284,81.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr02,7831854,7832103,50,0.88,False,1
+chr02_007831956,exclude,multicopy,True,samples_only,1,0.284,81.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr02,7831854,7832103,50,0.88,False,1
 chr02_007919124,keep,,False,none,0,0.0,130.0,True,,False,False,False,False,chr02,7919021,7919270,11,1.0,False,0
 chr02_007999283,keep,,False,none,0,0.0,146.0,True,,False,False,False,False,chr02,7999188,7999437,28,1.0,False,0
 chr02_008110219,keep,,False,none,0,0.0,116.0,True,,False,False,False,False,chr02,8110055,8110304,12,1.0,False,0
@@ -274,14 +274,14 @@ chr02_009074672,keep,,False,none,0,0.0,102.0,True,,False,False,False,False,chr02
 chr02_009108416,keep,,False,none,0,0.0328,61.0,True,,False,False,False,False,chr02,9108316,9108565,52,1.0,False,0
 chr02_009519083,keep,,False,none,0,0.2373,59.0,True,,False,False,False,False,chr02,9518992,9519241,17,1.0,False,1
 chr02_009579827,keep,,False,none,1,0.0,37.0,False,,False,False,False,False,chr02,9579654,9579903,17,0.529,False,1
-chr02_009687667,exclude,multicopy,True,both,91,0.8601,143.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr02,9687468,9687717,149,0.154,False,786
+chr02_009687667,exclude,multicopy,True,both,91,0.8601,143.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr02,9687468,9687717,149,0.154,False,786
 chr02_010104653,keep,,False,none,0,0.0,57.0,True,,False,False,False,False,chr02,10104612,10104861,31,1.0,False,0
 chr02_010146552,keep,,False,none,0,0.0,132.0,True,,False,False,False,False,chr02,10146468,10146717,28,1.0,False,0
 chr02_010312403,keep,,False,none,0,0.0294,136.0,True,,False,False,False,False,chr02,10312233,10312482,20,1.0,False,0
 chr02_010401874,keep,,False,none,0,0.0,130.0,True,,False,False,False,False,chr02,10401799,10402048,14,1.0,False,0
 chr02_010602706,keep,,False,none,0,0.0,36.0,False,,False,False,False,False,chr02,10602660,10602909,10,1.0,False,0
-chr02_011012019,exclude,multicopy,True,both,19,0.3514,74.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr02,11011869,11012118,43,0.279,False,0
-chr02_011218070,exclude,multicopy,True,both,44,0.8267,75.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr02,11217928,11218177,75,0.027,False,11
+chr02_011012019,exclude,multicopy,True,both,19,0.3514,74.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr02,11011869,11012118,43,0.279,False,0
+chr02_011218070,exclude,multicopy,True,both,44,0.8267,75.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr02,11217928,11218177,75,0.027,False,11
 chr02_011223087,keep,,False,none,0,0.0,4.0,False,,False,False,False,False,chr02,11223034,11223283,4,1.0,False,2
 chr02_011228100,exclude,multicopy,True,sites_only,34,0.0725,69.0,True,,False,False,False,False,chr02,11227887,11228136,40,0.15,False,3
 chr02_012142754,keep,,False,none,0,0.0,20.0,False,,False,False,False,False,chr02,12142692,12142941,3,1.0,False,19
@@ -295,7 +295,7 @@ chr02_013727869,keep,,False,none,2,0.0923,65.0,True,,False,False,False,False,chr
 chr02_014163875,keep,,False,none,0,0.0,114.0,True,,False,False,False,False,chr02,14163798,14164047,29,1.0,False,0
 chr02_014180458,keep,,False,none,0,0.0,66.0,True,,False,False,False,False,chr02,14180426,14180675,14,1.0,False,0
 chr02_014468751,keep,,False,none,0,0.0,30.0,False,,False,False,False,False,chr02,14468646,14468895,6,1.0,False,0
-chr02_014716836,exclude,multicopy,True,both,43,0.8261,92.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr02,14716663,14716912,260,0.054,False,54
+chr02_014716836,exclude,multicopy,True,both,43,0.8261,92.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr02,14716663,14716912,260,0.054,False,54
 chr02_014873912,keep,,False,none,0,0.0,21.0,False,,False,False,False,False,chr02,14873833,14874082,8,1.0,False,154
 chr02_014934577,keep,,False,none,0,,0.0,False,,False,False,False,False,chr02,14934357,14934606,8,1.0,False,0
 chr02_015061360,keep,,False,none,0,0.0,34.0,False,,False,False,False,False,chr02,15061209,15061458,8,1.0,False,0
@@ -341,7 +341,7 @@ chr03_001847102,keep,,False,none,0,0.0,136.0,True,,False,False,False,False,chr03
 chr03_002416812,keep,,False,none,0,0.0,31.0,False,,False,False,False,False,chr03,2416668,2416917,16,1.0,False,0
 chr03_002523341,keep,,False,none,0,0.0,74.0,True,,False,False,False,False,chr03,2523134,2523383,30,1.0,False,1
 chr03_002608549,keep,,False,none,0,0.0,105.0,True,,False,False,False,False,chr03,2608382,2608631,13,1.0,False,0
-chr03_002741611,exclude,multicopy,True,samples_only,3,0.7806,155.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr03,2741582,2741831,81,0.395,False,3
+chr03_002741611,exclude,multicopy,True,samples_only,3,0.7806,155.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr03,2741582,2741831,81,0.395,False,3
 chr03_002767177,keep,,False,none,0,0.0,143.0,True,,False,False,False,False,chr03,2767115,2767364,21,1.0,False,0
 chr03_002798014,keep,,False,none,0,0.0,57.0,True,,False,False,False,False,chr03,2797987,2798236,5,1.0,False,0
 chr03_002918009,keep,,False,none,0,0.0,36.0,False,,False,False,False,False,chr03,2917930,2918179,9,1.0,False,0
@@ -409,8 +409,8 @@ chr03_011842078,keep,,False,none,0,0.0,114.0,True,,False,False,False,False,chr03
 chr03_012004179,keep,,False,none,0,0.0,127.0,True,,False,False,False,False,chr03,12004147,12004396,31,1.0,False,0
 chr03_012017154,keep,,False,none,0,0.0,137.0,True,,False,False,False,False,chr03,12016975,12017224,20,1.0,False,0
 chr03_012130044,keep,,False,none,1,0.0339,59.0,True,,False,False,False,False,chr03,12130000,12130249,12,0.667,False,1
-chr03_012236674,exclude,multicopy,True,both,5,0.6139,101.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr03,12236619,12236868,62,0.339,False,5
-chr03_013023989,exclude,multicopy,True,both,11,0.9141,163.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr03,13023911,13024160,332,0.096,False,15
+chr03_012236674,exclude,multicopy,True,both,5,0.6139,101.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr03,12236619,12236868,62,0.339,False,5
+chr03_013023989,exclude,multicopy,True,both,11,0.9141,163.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr03,13023911,13024160,332,0.096,False,15
 chr03_013319738,keep,,False,none,0,0.0,87.0,True,,False,False,False,False,chr03,13319597,13319846,12,1.0,False,0
 chr03_013417127,keep,,False,none,0,0.0,122.0,True,,False,False,False,False,chr03,13417023,13417272,17,1.0,False,1
 chr03_013891250,exclude,multicopy,True,sites_only,9,0.0638,47.0,False,,False,False,False,False,chr03,13891070,13891319,12,0.5,False,170
@@ -428,7 +428,7 @@ chr03_016100264,keep,,False,none,0,0.0,24.0,False,,False,False,False,False,chr03
 chr03_016348922,keep,,False,none,1,0.25,12.0,False,,False,False,False,False,chr03,16348776,16349025,11,0.455,False,67
 chr03_016524403,keep,,False,none,0,0.0,70.0,True,,False,False,False,False,chr03,16524219,16524468,13,1.0,False,0
 chr03_016699881,keep,,False,none,0,0.0,114.0,True,,False,False,False,False,chr03,16699729,16699978,5,1.0,False,0
-chr03_016870748,exclude,multicopy,True,samples_only,1,0.5232,151.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr03,16870545,16870794,111,0.405,False,2
+chr03_016870748,exclude,multicopy,True,samples_only,1,0.5232,151.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr03,16870545,16870794,111,0.405,False,2
 chr03_017064328,keep,,False,none,1,0.0,31.0,False,,False,False,False,False,chr03,17064255,17064504,11,0.818,False,3
 chr03_017088170,keep,,False,none,0,0.0408,49.0,False,,False,False,False,False,chr03,17087956,17088205,16,1.0,False,1
 chr03_017124297,keep,,False,none,1,0.0,11.0,False,,False,False,False,False,chr03,17124263,17124512,7,0.857,False,1
@@ -439,7 +439,7 @@ chr03_018522279,keep,,False,none,0,0.0083,120.0,True,,False,False,False,False,ch
 chr03_018718696,keep,,False,none,0,0.0,49.0,False,,False,False,False,False,chr03,18718494,18718743,9,1.0,False,0
 chr03_018757229,keep,,False,none,0,0.1765,119.0,True,,False,False,False,False,chr03,18757027,18757276,26,1.0,False,0
 chr03_018806100,keep,,False,none,0,,0.0,False,,False,False,False,False,chr03,18805932,18806181,7,1.0,False,1
-chr03_018839347,exclude,multicopy,True,both,6,0.7829,152.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr03,18839175,18839424,100,0.31,False,5
+chr03_018839347,exclude,multicopy,True,both,6,0.7829,152.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr03,18839175,18839424,100,0.31,False,5
 chr03_019297507,keep,,False,none,0,0.0,55.0,True,,False,False,False,False,chr03,19297400,19297649,8,1.0,False,0
 chr03_019307529,keep,,False,none,0,0.0,62.0,True,,False,False,False,False,chr03,19307332,19307581,13,1.0,False,0
 chr03_019420706,keep,,False,none,2,0.0,48.0,False,,False,False,False,False,chr03,19420547,19420796,25,0.96,False,7
@@ -508,14 +508,14 @@ chr04_007023874,keep,,False,none,0,0.0,58.0,True,,False,False,False,False,chr04,
 chr04_007064471,keep,,False,none,0,0.0,30.0,False,,False,False,False,False,chr04,7064263,7064512,27,0.926,False,0
 chr04_007185750,keep,,False,none,0,0.0,55.0,True,,False,False,False,False,chr04,7185557,7185806,8,1.0,False,0
 chr04_007625713,keep,,False,none,0,0.0,66.0,True,,False,False,False,False,chr04,7625532,7625781,14,1.0,False,1
-chr04_007897232,exclude,multicopy,True,both,8,0.3496,123.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr04,7897133,7897382,38,0.526,False,12
+chr04_007897232,exclude,multicopy,True,both,8,0.3496,123.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr04,7897133,7897382,38,0.526,False,12
 chr04_008180602,keep,,False,none,0,0.0207,145.0,True,,False,False,False,False,chr04,8180538,8180787,17,1.0,False,14
 chr04_008773769,keep,,False,none,0,0.0,65.0,True,,False,False,False,False,chr04,8773725,8773974,9,1.0,False,0
 chr04_008778360,keep,,False,none,0,0.01,100.0,True,,False,False,False,False,chr04,8778324,8778573,14,1.0,False,0
 chr04_008878077,keep,,False,none,0,0.0,52.0,True,,False,False,False,False,chr04,8877881,8878130,19,1.0,False,0
 chr04_008911029,keep,,False,none,0,0.0,55.0,True,,False,False,False,False,chr04,8910953,8911202,8,1.0,False,0
 chr04_008940407,keep,,False,none,0,0.0,126.0,True,,False,False,False,False,chr04,8940237,8940486,7,1.0,False,0
-chr04_008965252,exclude,multicopy,True,samples_only,2,0.3,140.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr04,8965065,8965314,32,0.594,False,2
+chr04_008965252,exclude,multicopy,True,samples_only,2,0.3,140.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr04,8965065,8965314,32,0.594,False,2
 chr04_009080979,keep,,False,none,0,0.2917,48.0,False,,False,False,False,False,chr04,9080810,9081059,115,1.0,False,0
 chr04_009111627,keep,,False,none,0,0.0074,135.0,True,,False,False,False,False,chr04,9111457,9111706,16,1.0,False,0
 chr04_009351656,keep,,False,none,0,0.0,133.0,True,,False,False,False,False,chr04,9351602,9351851,25,1.0,False,0
@@ -525,7 +525,7 @@ chr04_009507699,keep,,False,none,0,0.0,113.0,True,,False,False,False,False,chr04
 chr04_009772491,keep,,False,none,0,0.0,63.0,True,,False,False,False,False,chr04,9772328,9772577,23,1.0,False,5
 chr04_009800666,keep,,False,none,0,,0.0,False,,False,False,False,False,chr04,9800558,9800807,15,1.0,False,0
 chr04_010003824,keep,,False,none,0,0.0,53.0,True,,False,False,False,False,chr04,10003647,10003896,19,1.0,False,1
-chr04_010254355,exclude,multicopy,True,both,48,0.6716,67.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr04,10254212,10254461,68,0.103,False,362
+chr04_010254355,exclude,multicopy,True,both,48,0.6716,67.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr04,10254212,10254461,68,0.103,False,362
 chr04_010551160,keep,,False,none,0,0.0,68.0,True,,False,False,False,False,chr04,10550954,10551203,13,1.0,False,0
 chr04_010789142,keep,,False,none,0,0.0,123.0,True,,False,False,False,False,chr04,10789049,10789298,12,1.0,False,0
 chr04_010848197,keep,,False,none,0,0.0,47.0,False,,False,False,False,False,chr04,10848093,10848342,17,1.0,False,0
@@ -539,7 +539,7 @@ chr04_011905645,keep,,False,none,0,0.0,117.0,True,,False,False,False,False,chr04
 chr04_012197137,keep,,False,none,0,,0.0,False,,False,False,False,False,chr04,12196996,12197245,7,1.0,False,0
 chr04_012324981,keep,,False,none,0,0.0,67.0,True,,False,False,False,False,chr04,12324763,12325012,9,1.0,False,2
 chr04_012366994,keep,,False,none,0,0.0,53.0,True,,False,False,False,False,chr04,12366853,12367102,12,1.0,False,2
-chr04_012817608,exclude,multicopy,True,both,31,0.7424,66.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr04,12817521,12817770,111,0.027,False,147
+chr04_012817608,exclude,multicopy,True,both,31,0.7424,66.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr04,12817521,12817770,111,0.027,False,147
 chr04_012943336,keep,,False,none,0,0.0,64.0,True,,False,False,False,False,chr04,12943268,12943517,10,1.0,False,0
 chr04_012971558,keep,,False,none,0,,0.0,False,,False,False,False,False,chr04,12971339,12971588,0,,False,422
 chr04_013113379,keep,,False,none,0,0.0,120.0,True,,False,False,False,False,chr04,13113292,13113541,17,1.0,False,0
@@ -557,8 +557,8 @@ chr04_014933250,keep,,False,none,0,0.0,116.0,True,,False,False,False,False,chr04
 chr04_014964966,keep,,False,none,0,0.0,117.0,True,,False,False,False,False,chr04,14964820,14965069,13,1.0,False,0
 chr04_015089943,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr04,15089800,15090049,9,1.0,False,0
 chr04_015111424,keep,,False,none,0,0.0,1.0,False,,False,False,False,False,chr04,15111363,15111612,3,1.0,False,0
-chr04_015163420,exclude,multicopy,True,both,9,0.7941,68.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr04,15163366,15163615,93,0.054,False,0
-chr04_015608448,exclude,multicopy,True,samples_only,4,0.3864,132.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr04,15608407,15608656,43,0.442,False,6
+chr04_015163420,exclude,multicopy,True,both,9,0.7941,68.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr04,15163366,15163615,93,0.054,False,0
+chr04_015608448,exclude,multicopy,True,samples_only,4,0.3864,132.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr04,15608407,15608656,43,0.442,False,6
 chr04_015799041,keep,,False,none,0,0.0,139.0,True,,False,False,False,False,chr04,15798939,15799188,22,1.0,False,1
 chr04_015857738,keep,,False,none,0,0.0,126.0,True,,False,False,False,False,chr04,15857549,15857798,25,1.0,False,0
 chr04_016003303,keep,,False,none,0,0.0,5.0,False,,False,False,False,False,chr04,16003107,16003356,1,1.0,False,0
@@ -582,7 +582,7 @@ chr04_018938227,keep,,False,none,0,0.0,57.0,True,,False,False,False,False,chr04,
 chr04_018992386,keep,,False,none,0,0.0,126.0,True,,False,False,False,False,chr04,18992173,18992422,29,1.0,False,0
 chr04_019017402,keep,,False,none,0,0.0,55.0,True,,False,False,False,False,chr04,19017349,19017598,12,1.0,False,0
 chr04_019252424,keep,,False,none,0,0.0,176.0,True,,False,False,False,False,chr04,19252204,19252453,48,1.0,False,0
-chr04_019586279,exclude,multicopy,True,both,10,0.8594,128.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr04,19586175,19586424,189,0.243,False,11
+chr04_019586279,exclude,multicopy,True,both,10,0.8594,128.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr04,19586175,19586424,189,0.243,False,11
 chr04_019851804,keep,,False,none,0,0.0,17.0,False,,False,False,False,False,chr04,19851600,19851849,10,1.0,False,0
 chr04_019892780,keep,,False,none,0,,0.0,False,,False,False,False,False,chr04,19892696,19892945,20,1.0,False,0
 chr04_019898983,keep,,False,none,0,0.0,102.0,True,,False,False,False,False,chr04,19898882,19899131,8,1.0,False,0
@@ -621,7 +621,7 @@ chr04_024209882,keep,,False,none,0,0.0,146.0,True,,False,False,False,False,chr04
 chr04_024330430,keep,,False,none,0,0.0,69.0,True,,False,False,False,False,chr04,24330287,24330536,22,1.0,False,0
 chr04_024390356,keep,,False,none,0,0.0,105.0,True,,False,False,False,False,chr04,24390180,24390429,12,1.0,False,0
 chr04_024458956,keep,,False,none,0,0.0,31.0,False,,False,False,False,False,chr04,24458742,24458991,12,1.0,False,0
-chr04_024538283,exclude,multicopy,True,samples_only,0,0.4348,92.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr04,24538175,24538424,22,1.0,False,0
+chr04_024538283,exclude,multicopy,True,samples_only,0,0.4348,92.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr04,24538175,24538424,22,1.0,False,0
 chr04_024672662,keep,,False,none,0,0.0,68.0,True,,False,False,False,False,chr04,24672557,24672806,22,1.0,False,1
 chr05_000288181,keep,,False,none,0,0.0,33.0,False,,False,False,False,False,chr05,288029,288278,10,0.9,False,0
 chr05_000331751,keep,,False,none,0,0.0,68.0,True,,False,False,False,False,chr05,331610,331859,15,1.0,False,0
@@ -683,7 +683,7 @@ chr05_007106592,keep,,False,none,0,0.0,130.0,True,,False,False,False,False,chr05
 chr05_007176958,keep,,False,none,0,0.0,101.0,True,,False,False,False,False,chr05,7176852,7177101,32,1.0,False,0
 chr05_007248099,keep,,False,none,0,0.0,70.0,True,,False,False,False,False,chr05,7248005,7248254,13,1.0,False,0
 chr05_007322050,keep,,False,none,0,0.0,134.0,True,,False,False,False,False,chr05,7321866,7322115,28,1.0,False,6
-chr05_007410060,exclude,multicopy,True,samples_only,1,0.5414,157.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr05,7409961,7410210,43,0.465,False,1
+chr05_007410060,exclude,multicopy,True,samples_only,1,0.5414,157.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr05,7409961,7410210,43,0.465,False,1
 chr05_007605115,keep,,False,none,0,0.0,131.0,True,,False,False,False,False,chr05,7605074,7605323,23,1.0,False,0
 chr05_007894272,keep,,False,none,0,0.0385,78.0,True,,False,False,False,False,chr05,7894122,7894371,13,1.0,False,0
 chr05_007984240,keep,,False,none,0,0.0247,81.0,True,,False,False,False,False,chr05,7984132,7984381,13,1.0,False,0
@@ -717,7 +717,7 @@ chr05_012436371,keep,,False,none,0,0.0,48.0,False,,False,False,False,False,chr05
 chr05_012450106,keep,,False,none,0,0.0,48.0,False,,False,False,False,False,chr05,12450049,12450298,18,1.0,False,20
 chr05_012684273,keep,,False,none,0,0.0,113.0,True,,False,False,False,False,chr05,12684190,12684439,27,1.0,False,0
 chr05_012707374,keep,,False,none,0,,0.0,False,,False,False,False,False,chr05,12707334,12707583,0,,False,0
-chr05_013774198,exclude,multicopy,True,samples_only,1,0.7778,72.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr05,13774010,13774259,79,0.101,False,1
+chr05_013774198,exclude,multicopy,True,samples_only,1,0.7778,72.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr05,13774010,13774259,79,0.101,False,1
 chr05_013915577,keep,,False,none,0,0.0,9.0,False,,False,False,False,False,chr05,13915429,13915678,8,1.0,False,0
 chr05_013959295,keep,,False,none,0,0.0,143.0,True,,False,False,False,False,chr05,13959254,13959503,20,1.0,False,0
 chr05_013987948,keep,,False,none,0,,0.0,False,,False,False,False,False,chr05,13987913,13988162,8,1.0,False,0
@@ -738,7 +738,7 @@ chr05_015855292,keep,,False,none,0,0.0,46.0,False,,False,False,False,False,chr05
 chr05_016092603,keep,,False,none,0,,0.0,False,,False,False,False,False,chr05,16092561,16092810,13,1.0,False,0
 chr05_016104110,keep,,False,none,0,0.0,97.0,True,,False,False,False,False,chr05,16103967,16104216,22,1.0,False,0
 chr05_016126933,keep,,False,none,0,0.0,55.0,True,,False,False,False,False,chr05,16126771,16127020,15,1.0,False,0
-chr05_016318144,exclude,multicopy,True,samples_only,0,0.5374,147.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr05,16318003,16318252,27,1.0,False,0
+chr05_016318144,exclude,multicopy,True,samples_only,0,0.5374,147.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr05,16318003,16318252,27,1.0,False,0
 chr05_016623349,keep,,False,none,0,0.4167,24.0,False,,False,False,False,False,chr05,16623188,16623437,31,1.0,False,1
 chr05_017567319,keep,,False,none,0,0.0,109.0,True,,False,False,False,False,chr05,17567132,17567381,16,1.0,False,0
 chr05_017661578,keep,,False,none,0,0.0,22.0,False,,False,False,False,False,chr05,17661437,17661686,7,1.0,False,2
@@ -749,12 +749,12 @@ chr05_018637660,keep,,False,none,0,0.0,28.0,False,,False,False,False,False,chr05
 chr05_018716039,keep,,False,none,0,,0.0,False,,False,False,False,False,chr05,18715836,18716085,22,1.0,False,0
 chr05_018799707,keep,,False,none,0,0.0,10.0,False,,False,False,False,False,chr05,18799566,18799815,8,1.0,False,0
 chr05_018820343,keep,,False,none,0,0.0,34.0,False,,False,False,False,False,chr05,18820163,18820412,7,1.0,False,0
-chr05_019422363,exclude,multicopy,True,samples_only,1,0.7516,153.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr05,19422191,19422440,36,0.472,False,1
+chr05_019422363,exclude,multicopy,True,samples_only,1,0.7516,153.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr05,19422191,19422440,36,0.472,False,1
 chr05_019490618,keep,,False,none,0,0.0,127.0,True,,False,False,False,False,chr05,19490445,19490694,9,1.0,False,0
 chr05_019502042,keep,,False,none,0,0.0,143.0,True,,False,False,False,False,chr05,19501829,19502078,13,1.0,False,0
 chr05_019712256,keep,,False,none,0,0.0,58.0,True,,False,False,False,False,chr05,19712200,19712449,9,1.0,False,0
 chr05_019826800,keep,,False,none,0,0.0,118.0,True,,False,False,False,False,chr05,19826743,19826992,17,1.0,False,0
-chr05_019843446,exclude,multicopy,True,samples_only,0,0.296,125.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr05,19843411,19843660,24,1.0,False,0
+chr05_019843446,exclude,multicopy,True,samples_only,0,0.296,125.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr05,19843411,19843660,24,1.0,False,0
 chr05_020059831,keep,,False,none,0,0.0,136.0,True,,False,False,False,False,chr05,20059628,20059877,22,1.0,False,0
 chr05_020164865,keep,,False,none,0,0.0417,48.0,False,,False,False,False,False,chr05,20164815,20165064,6,1.0,False,0
 chr05_020231305,keep,,False,none,0,0.0,125.0,True,,False,False,False,False,chr05,20231252,20231501,29,1.0,False,0
@@ -769,7 +769,7 @@ chr05_021358523,keep,,False,none,0,0.0,77.0,True,,False,False,False,False,chr05,
 chr05_021403796,keep,,False,none,0,0.0,117.0,True,,False,False,False,False,chr05,21403707,21403956,13,1.0,False,0
 chr05_021432923,keep,,False,none,0,0.0,45.0,False,,False,False,False,False,chr05,21432721,21432970,10,1.0,False,0
 chr05_021509640,keep,,False,none,0,0.0,15.0,False,,False,False,False,False,chr05,21509475,21509724,1,1.0,False,2
-chr05_021614943,exclude,multicopy,True,both,6,0.7875,160.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr05,21614869,21615118,208,0.178,False,5
+chr05_021614943,exclude,multicopy,True,both,6,0.7875,160.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr05,21614869,21615118,208,0.178,False,5
 chr05_022449123,keep,,False,none,0,0.0,77.0,True,,False,False,False,False,chr05,22449017,22449266,21,1.0,False,0
 chr05_022514516,keep,,False,none,0,0.0,107.0,True,,False,False,False,False,chr05,22514313,22514562,25,1.0,False,0
 chr05_022607753,keep,,False,none,0,0.0,62.0,True,,False,False,False,False,chr05,22607609,22607858,17,1.0,False,0
@@ -812,7 +812,7 @@ chr06_001222702,keep,,False,none,0,0.0,127.0,True,,False,False,False,False,chr06
 chr06_001339922,keep,,False,none,0,0.0,31.0,False,,False,False,False,False,chr06,1339768,1340017,5,1.0,False,2
 chr06_001396501,keep,,False,none,0,0.0,48.0,False,,False,False,False,False,chr06,1396424,1396673,10,1.0,False,0
 chr06_001539514,keep,,False,none,0,0.0,124.0,True,,False,False,False,False,chr06,1539445,1539694,7,1.0,False,0
-chr06_001595758,exclude,multicopy,True,both,5,0.5472,159.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr06,1595706,1595955,303,0.637,False,8
+chr06_001595758,exclude,multicopy,True,both,5,0.5472,159.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr06,1595706,1595955,303,0.637,False,8
 chr06_002027772,keep,,False,none,0,0.0,86.0,True,,False,False,False,False,chr06,2027582,2027831,40,1.0,False,0
 chr06_002035830,keep,,False,none,0,0.0,77.0,True,,False,False,False,False,chr06,2035645,2035894,16,1.0,False,0
 chr06_002312300,keep,,False,none,0,0.0,93.0,True,,False,False,False,False,chr06,2312096,2312345,27,1.0,False,0
@@ -874,7 +874,7 @@ chr06_009016290,keep,,False,none,0,0.0,16.0,False,,False,False,False,False,chr06
 chr06_009101617,keep,,False,none,0,0.0,124.0,True,,False,False,False,False,chr06,9101571,9101820,7,1.0,False,0
 chr06_009230339,keep,,False,none,0,0.0,127.0,True,,False,False,False,False,chr06,9230170,9230419,29,0.931,False,0
 chr06_009399438,keep,,False,none,4,,0.0,False,,False,False,False,False,chr06,9399400,9399649,10,0.6,False,14
-chr06_009426223,exclude,multicopy,True,samples_only,1,0.8387,155.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr06,9426067,9426316,95,0.8,False,1
+chr06_009426223,exclude,multicopy,True,samples_only,1,0.8387,155.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr06,9426067,9426316,95,0.8,False,1
 chr06_010827272,exclude,multicopy,True,sites_only,14,0.0702,57.0,True,,False,False,False,False,chr06,10827227,10827476,23,0.696,False,325
 chr06_010942943,keep,,False,none,0,0.0,135.0,True,,False,False,False,False,chr06,10942879,10943128,43,1.0,False,1
 chr06_011274054,keep,,False,none,2,0.0,19.0,False,,False,False,False,False,chr06,11273901,11274150,16,0.812,False,0
@@ -886,9 +886,9 @@ chr06_011805674,keep,,False,none,1,0.1081,37.0,False,,False,False,False,False,ch
 chr06_012125896,keep,,False,none,0,0.0,3.0,False,,False,False,False,False,chr06,12125849,12126098,1,1.0,False,2
 chr06_012190713,keep,,False,none,0,0.2075,53.0,True,,False,False,False,False,chr06,12190568,12190817,13,1.0,False,0
 chr06_012573896,keep,,False,none,0,0.0,119.0,True,,False,False,False,False,chr06,12573740,12573989,6,1.0,False,0
-chr06_012739157,exclude,multicopy,True,samples_only,0,0.3385,65.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr06,12738954,12739203,34,1.0,False,0
-chr06_012749282,exclude,multicopy,True,both,21,0.7692,91.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr06,12749117,12749366,155,0.077,False,51
-chr06_012782367,exclude,multicopy,True,both,163,0.8908,174.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr06,12782286,12782535,2048,0.006,False,263
+chr06_012739157,exclude,multicopy,True,samples_only,0,0.3385,65.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr06,12738954,12739203,34,1.0,False,0
+chr06_012749282,exclude,multicopy,True,both,21,0.7692,91.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr06,12749117,12749366,155,0.077,False,51
+chr06_012782367,exclude,multicopy,True,both,163,0.8908,174.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr06,12782286,12782535,2048,0.006,False,263
 chr06_012978142,keep,,False,none,0,0.0,97.0,True,,False,False,False,False,chr06,12978074,12978323,19,1.0,False,0
 chr06_013252252,keep,,False,none,0,0.0,45.0,False,,False,False,False,False,chr06,13252093,13252342,23,1.0,False,0
 chr06_013287594,keep,,False,none,0,0.0,55.0,True,,False,False,False,False,chr06,13287487,13287736,16,1.0,False,0
@@ -965,7 +965,7 @@ chr07_000753219,keep,,False,none,0,0.0,86.0,True,,False,False,False,False,chr07,
 chr07_000848595,keep,,False,none,0,0.0,122.0,True,,False,False,False,False,chr07,848383,848632,38,1.0,False,0
 chr07_000901786,keep,,False,none,0,0.0,125.0,True,,False,False,False,False,chr07,901612,901861,9,1.0,False,0
 chr07_000912432,keep,,False,none,0,0.0,111.0,True,,False,False,False,False,chr07,912329,912578,18,1.0,False,0
-chr07_001013924,exclude,multicopy,True,samples_only,0,0.4231,156.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,1013855,1014104,43,1.0,False,0
+chr07_001013924,exclude,multicopy,True,samples_only,0,0.4231,156.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,1013855,1014104,43,1.0,False,0
 chr07_001406148,keep,,False,none,0,0.0,137.0,True,,False,False,False,False,chr07,1405986,1406235,23,1.0,False,0
 chr07_001683016,keep,,False,none,0,0.0,139.0,True,,False,False,False,False,chr07,1682831,1683080,22,1.0,False,0
 chr07_001722783,keep,,False,none,0,0.0,135.0,True,,False,False,False,False,chr07,1722707,1722956,15,1.0,False,0
@@ -1001,7 +1001,7 @@ chr07_004954935,keep,,False,none,0,0.0,123.0,True,,False,False,False,False,chr07
 chr07_005137751,keep,,False,none,0,0.0,94.0,True,,False,False,False,False,chr07,5137548,5137797,20,1.0,False,0
 chr07_005153214,keep,,False,none,0,0.0,147.0,True,,False,False,False,False,chr07,5153069,5153318,21,1.0,False,0
 chr07_005287413,keep,,False,none,0,0.0,130.0,True,,False,False,False,False,chr07,5287235,5287484,20,1.0,False,0
-chr07_005361455,exclude,multicopy,True,samples_only,1,0.2707,133.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,5361393,5361642,13,0.462,False,0
+chr07_005361455,exclude,multicopy,True,samples_only,1,0.2707,133.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,5361393,5361642,13,0.462,False,0
 chr07_005435910,keep,,False,none,0,0.0,128.0,True,,False,False,False,False,chr07,5435869,5436118,23,1.0,False,0
 chr07_005524717,keep,,False,none,0,0.0,150.0,True,,False,False,False,False,chr07,5524567,5524816,28,1.0,False,0
 chr07_005620579,keep,,False,none,0,0.1111,54.0,True,,False,False,False,False,chr07,5620480,5620729,23,1.0,False,0
@@ -1027,13 +1027,13 @@ chr07_008205087,keep,,False,none,0,,0.0,False,,False,False,False,False,chr07,820
 chr07_008330361,keep,,False,none,0,0.0,68.0,True,,False,False,False,False,chr07,8330220,8330469,28,1.0,False,0
 chr07_008453902,keep,,False,none,0,0.0,129.0,True,,False,False,False,False,chr07,8453821,8454070,22,1.0,False,0
 chr07_008763116,keep,,False,none,0,0.0,88.0,True,,False,False,False,False,chr07,8762906,8763155,19,1.0,False,0
-chr07_009466465,exclude,multicopy,True,both,33,0.3721,86.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,9466388,9466637,46,0.674,False,64
-chr07_009671452,exclude,multicopy,True,both,37,0.8831,154.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,9671295,9671544,223,0.036,False,133
+chr07_009466465,exclude,multicopy,True,both,33,0.3721,86.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,9466388,9466637,46,0.674,False,64
+chr07_009671452,exclude,multicopy,True,both,37,0.8831,154.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,9671295,9671544,223,0.036,False,133
 chr07_009942406,keep,,False,none,0,0.0,32.0,False,,False,False,False,False,chr07,9942302,9942551,10,1.0,False,0
 chr07_010058096,keep,,False,none,0,0.0,125.0,True,,False,False,False,False,chr07,10057895,10058144,8,1.0,False,4
 chr07_010166491,keep,,False,none,1,0.1071,56.0,True,,False,False,False,False,chr07,10166301,10166550,14,0.929,False,30
-chr07_010187810,exclude,multicopy,True,samples_only,3,0.4085,71.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,10187669,10187918,43,0.256,False,3
-chr07_010411503,exclude,multicopy,True,both,39,0.8067,150.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,10411295,10411544,213,0.146,False,80
+chr07_010187810,exclude,multicopy,True,samples_only,3,0.4085,71.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,10187669,10187918,43,0.256,False,3
+chr07_010411503,exclude,multicopy,True,both,39,0.8067,150.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,10411295,10411544,213,0.146,False,80
 chr07_010505034,keep,,False,none,0,0.0,31.0,False,,False,False,False,False,chr07,10505002,10505251,9,1.0,False,0
 chr07_010921283,keep,,False,none,0,0.0,64.0,True,,False,False,False,False,chr07,10921106,10921355,11,1.0,False,0
 chr07_011183682,keep,,False,none,0,0.2154,65.0,True,,False,False,False,False,chr07,11183603,11183852,16,1.0,False,4
@@ -1048,7 +1048,7 @@ chr07_012131816,keep,,False,none,0,0.0,48.0,False,,False,False,False,False,chr07
 chr07_012401647,keep,,False,none,0,0.0,74.0,True,,False,False,False,False,chr07,12401573,12401822,14,1.0,False,0
 chr07_012413768,keep,,False,none,0,0.0,27.0,False,,False,False,False,False,chr07,12413661,12413910,3,1.0,False,0
 chr07_012452414,keep,,False,none,0,0.0,137.0,True,,False,False,False,False,chr07,12452321,12452570,15,1.0,False,0
-chr07_013079543,exclude,multicopy,True,both,15,0.75,128.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,13079435,13079684,153,0.072,False,32
+chr07_013079543,exclude,multicopy,True,both,15,0.75,128.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,13079435,13079684,153,0.072,False,32
 chr07_013771138,keep,,False,none,1,0.0,60.0,True,,False,False,False,False,chr07,13771071,13771320,21,0.905,False,10
 chr07_013861474,keep,,False,none,0,0.0,40.0,False,,False,False,False,False,chr07,13861288,13861537,16,1.0,False,0
 chr07_013866124,keep,,False,none,0,0.0,95.0,True,,False,False,False,False,chr07,13866031,13866280,20,1.0,False,0
@@ -1057,7 +1057,7 @@ chr07_013965750,keep,,False,none,0,,0.0,False,,False,False,False,False,chr07,139
 chr07_014011718,keep,,False,none,0,0.0,139.0,True,,False,False,False,False,chr07,14011634,14011883,22,1.0,False,0
 chr07_014301977,keep,,False,none,0,0.0,140.0,True,,False,False,False,False,chr07,14301794,14302043,21,1.0,False,0
 chr07_014429711,keep,,False,none,0,0.0,38.0,False,,False,False,False,False,chr07,14429525,14429774,9,1.0,False,0
-chr07_014742514,exclude,multicopy,True,both,5,0.2705,122.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,14742484,14742733,26,0.692,False,5
+chr07_014742514,exclude,multicopy,True,both,5,0.2705,122.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,14742484,14742733,26,0.692,False,5
 chr07_014877586,keep,,False,none,0,0.0,38.0,False,,False,False,False,False,chr07,14877480,14877729,24,1.0,False,0
 chr07_014927544,keep,,False,none,0,0.0,90.0,True,,False,False,False,False,chr07,14927398,14927647,21,1.0,False,0
 chr07_015032795,keep,,False,none,2,0.1856,97.0,True,,False,False,False,False,chr07,15032586,15032835,22,0.682,False,2
@@ -1085,7 +1085,7 @@ chr07_018199396,keep,,False,none,0,0.0,149.0,True,,False,False,False,False,chr07
 chr07_018268329,keep,,False,none,0,0.0,146.0,True,,False,False,False,False,chr07,18268167,18268416,13,1.0,False,0
 chr07_018762672,keep,,False,none,0,0.0,107.0,True,,False,False,False,False,chr07,18762603,18762852,26,1.0,False,1
 chr07_018952664,keep,,False,none,0,0.0,147.0,True,,False,False,False,False,chr07,18952615,18952864,17,1.0,False,0
-chr07_019079302,exclude,multicopy,True,samples_only,3,0.5571,70.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,19079209,19079458,80,0.512,False,3
+chr07_019079302,exclude,multicopy,True,samples_only,3,0.5571,70.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,19079209,19079458,80,0.512,False,3
 chr07_019265182,keep,,False,none,0,0.0,106.0,True,,False,False,False,False,chr07,19264995,19265244,24,1.0,False,0
 chr07_019355538,keep,,False,none,0,0.0,85.0,True,,False,False,False,False,chr07,19355343,19355592,14,1.0,False,0
 chr07_019483212,keep,,False,none,0,0.0,83.0,True,,False,False,False,False,chr07,19483056,19483305,24,1.0,False,0
@@ -1100,7 +1100,7 @@ chr07_020218813,keep,,False,none,0,0.0476,63.0,True,,False,False,False,False,chr
 chr07_020279884,keep,,False,none,0,0.0,42.0,False,,False,False,False,False,chr07,20279793,20280042,9,1.0,False,0
 chr07_020394076,keep,,False,none,0,0.0,139.0,True,,False,False,False,False,chr07,20394043,20394292,20,1.0,False,0
 chr07_020674476,keep,,False,none,0,0.0,58.0,True,,False,False,False,False,chr07,20674293,20674542,8,1.0,False,0
-chr07_020816494,exclude,multicopy,True,both,18,0.7972,143.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,20816340,20816589,132,0.0,False,44
+chr07_020816494,exclude,multicopy,True,both,18,0.7972,143.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,20816340,20816589,132,0.0,False,44
 chr07_021024124,keep,,False,none,0,,0.0,False,,False,False,False,False,chr07,21023919,21024168,6,1.0,False,0
 chr07_021163398,keep,,False,none,0,0.0,72.0,True,,False,False,False,False,chr07,21163178,21163427,10,1.0,False,0
 chr07_021314007,keep,,False,none,0,0.0,17.0,False,,False,False,False,False,chr07,21313854,21314103,17,1.0,False,0
@@ -1112,7 +1112,7 @@ chr07_021993268,keep,,False,none,0,0.0089,112.0,True,,False,False,False,False,ch
 chr07_022101387,keep,,False,none,0,0.0,141.0,True,,False,False,False,False,chr07,22101284,22101533,27,1.0,False,0
 chr07_022158438,keep,,False,none,0,0.0,152.0,True,,False,False,False,False,chr07,22158336,22158585,17,1.0,False,0
 chr07_022250380,keep,,False,none,0,0.0,75.0,True,,False,False,False,False,chr07,22250288,22250537,20,1.0,False,0
-chr07_022332443,exclude,multicopy,True,samples_only,0,0.4568,162.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,22332343,22332592,40,1.0,False,0
+chr07_022332443,exclude,multicopy,True,samples_only,0,0.4568,162.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,22332343,22332592,40,1.0,False,0
 chr07_022580510,keep,,False,none,0,0.0,67.0,True,,False,False,False,False,chr07,22580316,22580565,12,1.0,False,0
 chr07_022684526,keep,,False,none,0,,0.0,False,,False,False,False,False,chr07,22684365,22684614,23,1.0,False,0
 chr07_022781371,keep,,False,none,0,0.0,70.0,True,,False,False,False,False,chr07,22781268,22781517,16,1.0,False,0
@@ -1138,10 +1138,10 @@ chr07_025141879,keep,,False,none,0,0.0,83.0,True,,False,False,False,False,chr07,
 chr07_025262311,keep,,False,none,0,0.0,131.0,True,,False,False,False,False,chr07,25262266,25262515,21,1.0,False,0
 chr07_025292334,keep,,False,none,0,0.0,63.0,True,,False,False,False,False,chr07,25292116,25292365,17,1.0,False,0
 chr07_025539255,keep,,False,none,0,0.0,115.0,True,,False,False,False,False,chr07,25539041,25539290,7,1.0,False,0
-chr07_025669872,exclude,multicopy,True,samples_only,1,0.3141,156.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,25669806,25670055,28,0.5,False,1
+chr07_025669872,exclude,multicopy,True,samples_only,1,0.3141,156.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,25669806,25670055,28,0.5,False,1
 chr07_025788310,keep,,False,none,0,0.0,24.0,False,,False,False,False,False,chr07,25788120,25788369,22,1.0,False,0
 chr07_025864543,keep,,False,none,0,0.0,62.0,True,,False,False,False,False,chr07,25864328,25864577,12,1.0,False,0
-chr07_026035309,exclude,multicopy,True,samples_only,0,0.2525,99.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr07,26035162,26035411,38,1.0,False,0
+chr07_026035309,exclude,multicopy,True,samples_only,0,0.2525,99.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr07,26035162,26035411,38,1.0,False,0
 chr07_026088428,keep,,False,none,0,0.0,68.0,True,,False,False,False,False,chr07,26088390,26088639,23,1.0,False,0
 chr07_026219399,keep,,False,none,0,0.0,111.0,True,,False,False,False,False,chr07,26219373,26219622,24,1.0,False,0
 chr07_026363663,keep,,False,none,0,0.0,141.0,True,,False,False,False,False,chr07,26363521,26363770,30,1.0,False,0
@@ -1181,7 +1181,7 @@ chr08_003320889,keep,,False,none,0,,0.0,False,,False,False,False,False,chr08,332
 chr08_003325142,keep,,False,none,0,0.0,134.0,True,,False,False,False,False,chr08,3325099,3325348,9,1.0,False,0
 chr08_003458571,keep,,False,none,0,0.0,107.0,True,,False,False,False,False,chr08,3458513,3458762,16,1.0,False,0
 chr08_003947543,keep,,False,none,0,0.0,112.0,True,,False,False,False,False,chr08,3947371,3947620,10,1.0,False,0
-chr08_003983159,exclude,multicopy,True,both,13,0.8795,83.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr08,3982951,3983200,158,0.032,False,14
+chr08_003983159,exclude,multicopy,True,both,13,0.8795,83.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr08,3982951,3983200,158,0.032,False,14
 chr08_003996076,keep,,False,none,0,0.0,153.0,True,,False,False,False,False,chr08,3995989,3996238,19,1.0,False,0
 chr08_004165884,keep,,False,none,0,0.0,96.0,True,,False,False,False,False,chr08,4165695,4165944,10,1.0,False,0
 chr08_004336696,keep,,False,none,0,0.0,117.0,True,,False,False,False,False,chr08,4336527,4336776,34,1.0,False,0
@@ -1193,13 +1193,13 @@ chr08_005880232,keep,,False,none,0,0.0645,62.0,True,,False,False,False,False,chr
 chr08_005928466,keep,,False,none,2,0.1277,47.0,False,,False,False,False,False,chr08,5928253,5928502,17,0.412,False,879
 chr08_005958620,keep,,False,none,0,0.0,72.0,True,,False,False,False,False,chr08,5958426,5958675,8,1.0,False,0
 chr08_006463013,keep,,False,none,1,0.1579,19.0,False,,False,False,False,False,chr08,6462855,6463104,9,0.889,False,102
-chr08_006673872,exclude,multicopy,True,both,181,0.8922,167.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr08,6673653,6673902,801,0.006,False,111
+chr08_006673872,exclude,multicopy,True,both,181,0.8922,167.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr08,6673653,6673902,801,0.006,False,111
 chr08_006711104,keep,,False,none,0,0.0,41.0,False,,False,False,False,False,chr08,6711010,6711259,11,1.0,False,20
 chr08_007224724,keep,,False,none,0,0.0075,133.0,True,,False,False,False,False,chr08,7224513,7224762,29,1.0,False,0
 chr08_007371419,keep,,False,none,1,0.1321,53.0,True,,False,False,False,False,chr08,7371336,7371585,27,0.481,False,1
 chr08_007443183,keep,,False,none,0,0.0,43.0,False,,False,False,False,False,chr08,7443039,7443288,9,1.0,False,0
 chr08_007542954,keep,,False,none,0,0.0,72.0,True,,False,False,False,False,chr08,7542784,7543033,8,1.0,False,0
-chr08_007624892,exclude,multicopy,True,both,15,0.5763,118.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr08,7624811,7625060,186,0.134,False,38
+chr08_007624892,exclude,multicopy,True,both,15,0.5763,118.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr08,7624811,7625060,186,0.134,False,38
 chr08_007781481,keep,,False,none,0,0.0,11.0,False,,False,False,False,False,chr08,7781419,7781668,6,1.0,False,0
 chr08_007812019,keep,,False,none,0,0.0,121.0,True,,False,False,False,False,chr08,7811912,7812161,21,1.0,False,0
 chr08_008013115,keep,,False,none,1,0.0,63.0,True,,False,False,False,False,chr08,8013023,8013272,43,0.86,False,0
@@ -1337,7 +1337,7 @@ chr09_001407687,keep,,False,none,0,0.0,99.0,True,,False,False,False,False,chr09,
 chr09_001464204,keep,,False,none,0,,0.0,False,,False,False,False,False,chr09,1464100,1464349,166,1.0,False,0
 chr09_001570454,keep,,False,none,0,0.0,119.0,True,,False,False,False,False,chr09,1570346,1570595,8,1.0,False,1
 chr09_001575098,keep,,False,none,0,0.0,129.0,True,,False,False,False,False,chr09,1575001,1575250,20,1.0,False,0
-chr09_001908410,exclude,multicopy,True,both,10,0.8523,149.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr09,1908365,1908614,108,0.176,False,19
+chr09_001908410,exclude,multicopy,True,both,10,0.8523,149.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr09,1908365,1908614,108,0.176,False,19
 chr09_002059854,keep,,False,none,0,0.0,93.0,True,,False,False,False,False,chr09,2059804,2060053,32,1.0,False,0
 chr09_002133495,keep,,False,none,0,0.0,34.0,False,,False,False,False,False,chr09,2133347,2133596,3,1.0,False,0
 chr09_002163503,keep,,False,none,0,0.0128,78.0,True,,False,False,False,False,chr09,2163291,2163540,21,1.0,False,0
@@ -1369,9 +1369,9 @@ chr09_005920585,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr09,
 chr09_006289741,keep,,False,none,0,0.0155,129.0,True,,False,False,False,False,chr09,6289576,6289825,20,1.0,False,0
 chr09_006476387,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr09,6476225,6476474,27,1.0,False,0
 chr09_006523189,keep,,False,none,0,0.0,124.0,True,,False,False,False,False,chr09,6523025,6523274,14,1.0,False,0
-chr09_006545394,exclude,multicopy,True,samples_only,0,0.3717,113.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr09,6545299,6545548,21,1.0,False,0
+chr09_006545394,exclude,multicopy,True,samples_only,0,0.3717,113.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr09,6545299,6545548,21,1.0,False,0
 chr09_006717488,keep,,False,none,0,0.0333,60.0,True,,False,False,False,False,chr09,6717275,6717524,43,0.907,False,0
-chr09_006856628,exclude,multicopy,True,samples_only,4,0.4286,147.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr09,6856603,6856852,57,0.579,False,13
+chr09_006856628,exclude,multicopy,True,samples_only,4,0.4286,147.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr09,6856603,6856852,57,0.579,False,13
 chr09_006915934,keep,,False,none,0,0.0,4.0,False,,False,False,False,False,chr09,6915877,6916126,1,1.0,False,0
 chr09_007047539,keep,,False,none,0,,0.0,False,,False,False,False,False,chr09,7047373,7047622,2,1.0,False,0
 chr09_007340617,keep,,False,none,0,0.0,73.0,True,,False,False,False,False,chr09,7340431,7340680,13,1.0,False,0
@@ -1387,7 +1387,7 @@ chr09_008843138,keep,,False,none,0,0.0,8.0,False,,False,False,False,False,chr09,
 chr09_008899268,keep,,False,none,0,0.0,92.0,True,,False,False,False,False,chr09,8899160,8899409,27,1.0,False,0
 chr09_009123606,keep,,False,none,0,,0.0,False,,False,False,False,False,chr09,9123503,9123752,1,1.0,False,0
 chr09_009471549,keep,,False,none,0,0.0153,131.0,True,,False,False,False,False,chr09,9471332,9471581,29,1.0,False,0
-chr09_009574099,exclude,multicopy,True,samples_only,0,0.3153,111.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr09,9574058,9574307,37,1.0,False,0
+chr09_009574099,exclude,multicopy,True,samples_only,0,0.3153,111.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr09,9574058,9574307,37,1.0,False,0
 chr09_009871460,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr09,9871363,9871612,18,1.0,False,0
 chr09_009877448,keep,,False,none,0,,0.0,False,,False,False,False,False,chr09,9877415,9877664,26,1.0,False,0
 chr09_009961711,keep,,False,none,1,0.0,10.0,False,,False,False,False,False,chr09,9961514,9961763,2,0.5,False,0
@@ -1400,8 +1400,8 @@ chr09_011141725,keep,,False,none,0,0.1429,140.0,True,,False,False,False,False,ch
 chr09_011260771,keep,,False,none,0,0.0,37.0,False,,False,False,False,False,chr09,11260630,11260879,13,1.0,False,0
 chr09_011490726,keep,,False,none,0,0.1724,58.0,True,,False,False,False,False,chr09,11490581,11490830,52,1.0,False,0
 chr09_011505184,keep,,False,none,0,0.0438,137.0,True,,False,False,False,False,chr09,11505155,11505404,22,1.0,False,0
-chr09_012364147,exclude,multicopy,True,samples_only,2,0.5263,76.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr09,12364054,12364303,59,0.763,False,1
-chr09_012518097,exclude,multicopy,True,samples_only,0,0.4194,93.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr09,12518042,12518291,53,1.0,False,1
+chr09_012364147,exclude,multicopy,True,samples_only,2,0.5263,76.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr09,12364054,12364303,59,0.763,False,1
+chr09_012518097,exclude,multicopy,True,samples_only,0,0.4194,93.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr09,12518042,12518291,53,1.0,False,1
 chr09_012644604,keep,,False,none,0,0.1711,76.0,True,,False,False,False,False,chr09,12644395,12644644,16,1.0,False,0
 chr09_012938914,keep,,False,none,0,0.0,87.0,True,,False,False,False,False,chr09,12938694,12938943,18,1.0,False,0
 chr09_012988622,keep,,False,none,0,0.0,129.0,True,,False,False,False,False,chr09,12988466,12988715,15,1.0,False,0
@@ -1411,7 +1411,7 @@ chr09_013691233,keep,,False,none,0,,0.0,False,,False,False,False,False,chr09,136
 chr09_013760838,keep,,False,none,0,0.0,116.0,True,,False,False,False,False,chr09,13760786,13761035,22,1.0,False,0
 chr09_013941933,keep,,False,none,0,0.1579,38.0,False,,False,False,False,False,chr09,13941781,13942030,16,1.0,False,0
 chr09_014021636,keep,,False,none,0,0.0,24.0,False,,False,False,False,False,chr09,14021570,14021819,23,1.0,False,3
-chr09_014060765,exclude,multicopy,True,samples_only,1,0.3243,74.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr09,14060736,14060985,46,0.783,False,19
+chr09_014060765,exclude,multicopy,True,samples_only,1,0.3243,74.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr09,14060736,14060985,46,0.783,False,19
 chr09_014307104,keep,,False,none,0,0.0,79.0,True,,False,False,False,False,chr09,14306946,14307195,30,1.0,False,0
 chr09_015179238,keep,,False,none,0,0.0,13.0,False,,False,False,False,False,chr09,15179066,15179315,0,,False,0
 chr09_015184868,keep,,False,none,0,,0.0,False,,False,False,False,False,chr09,15184648,15184897,1,1.0,False,0
@@ -1420,7 +1420,7 @@ chr09_016162955,keep,,False,none,0,0.0,83.0,True,,False,False,False,False,chr09,
 chr09_016604308,keep,,False,none,0,0.0,38.0,False,,False,False,False,False,chr09,16604163,16604412,2,1.0,False,0
 chr09_016770867,keep,,False,none,0,0.0,91.0,True,,False,False,False,False,chr09,16770770,16771019,18,1.0,False,0
 chr09_016778628,keep,,False,none,0,0.0,31.0,False,,False,False,False,False,chr09,16778573,16778822,15,1.0,False,0
-chr09_016939467,exclude,multicopy,True,both,5,0.4355,62.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr09,16939373,16939622,78,0.385,False,11
+chr09_016939467,exclude,multicopy,True,both,5,0.4355,62.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr09,16939373,16939622,78,0.385,False,11
 chr09_017027125,keep,,False,none,0,,0.0,False,,False,False,False,False,chr09,17026947,17027196,1,1.0,False,42
 chr09_017042538,keep,,False,none,0,,0.0,False,,False,False,False,False,chr09,17042479,17042728,24,1.0,False,0
 chr09_017443227,keep,,False,none,1,0.2131,61.0,True,,False,False,False,False,chr09,17443042,17443291,40,0.95,False,0
@@ -1441,7 +1441,7 @@ chr09_019584634,keep,,False,none,0,0.0,108.0,True,,False,False,False,False,chr09
 chr09_019620590,keep,,False,none,0,0.0,35.0,False,,False,False,False,False,chr09,19620388,19620637,18,1.0,False,0
 chr09_019944895,keep,,False,none,0,0.0,149.0,True,,False,False,False,False,chr09,19944684,19944933,20,1.0,False,0
 chr09_020076794,keep,,False,none,0,0.0,121.0,True,,False,False,False,False,chr09,20076747,20076996,9,1.0,False,0
-chr09_020375716,exclude,multicopy,True,samples_only,0,0.25,64.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr09,20375623,20375872,40,1.0,False,0
+chr09_020375716,exclude,multicopy,True,samples_only,0,0.25,64.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr09,20375623,20375872,40,1.0,False,0
 chr09_020833122,keep,,False,none,1,0.0,170.0,True,,False,False,False,False,chr09,20832980,20833229,24,0.5,False,0
 chr09_020937407,keep,,False,none,0,0.0,42.0,False,,False,False,False,False,chr09,20937301,20937550,33,1.0,False,0
 chr09_021041110,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr09,21041060,21041309,31,1.0,False,0
@@ -1481,12 +1481,12 @@ chr10_002983812,keep,,False,none,0,,0.0,False,,False,False,False,False,chr10,298
 chr10_003075440,keep,,False,none,0,0.0,130.0,True,,False,False,False,False,chr10,3075250,3075499,17,1.0,False,0
 chr10_003119620,keep,,False,none,0,,0.0,False,,False,False,False,False,chr10,3119553,3119802,26,1.0,False,0
 chr10_003378856,keep,,False,none,0,0.0,123.0,True,,False,False,False,False,chr10,3378710,3378959,25,1.0,False,0
-chr10_003504931,exclude,multicopy,True,samples_only,0,0.4161,149.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr10,3504748,3504997,21,1.0,False,0
+chr10_003504931,exclude,multicopy,True,samples_only,0,0.4161,149.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr10,3504748,3504997,21,1.0,False,0
 chr10_003623296,keep,,False,none,0,0.0,55.0,True,,False,False,False,False,chr10,3623081,3623330,15,1.0,False,0
 chr10_003690488,keep,,False,none,0,0.0,118.0,True,,False,False,False,False,chr10,3690438,3690687,8,1.0,False,0
 chr10_004005256,keep,,False,none,0,0.0,63.0,True,,False,False,False,False,chr10,4005051,4005300,17,1.0,False,0
 chr10_004107852,keep,,False,none,0,0.0,120.0,True,,False,False,False,False,chr10,4107649,4107898,19,1.0,False,0
-chr10_004157673,exclude,multicopy,True,samples_only,0,0.2754,69.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr10,4157457,4157706,11,1.0,False,1
+chr10_004157673,exclude,multicopy,True,samples_only,0,0.2754,69.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr10,4157457,4157706,11,1.0,False,1
 chr10_004207949,keep,,False,none,0,0.0,94.0,True,,False,False,False,False,chr10,4207731,4207980,23,1.0,False,0
 chr10_004243527,keep,,False,none,0,0.0,130.0,True,,False,False,False,False,chr10,4243486,4243735,14,1.0,False,0
 chr10_004324996,keep,,False,none,0,0.0,52.0,True,,False,False,False,False,chr10,4324896,4325145,3,1.0,False,0
@@ -1542,11 +1542,11 @@ chr10_012387054,keep,,False,none,0,0.0,122.0,True,,False,False,False,False,chr10
 chr10_012408672,keep,,False,none,0,0.0,81.0,True,,False,False,False,False,chr10,12408523,12408772,13,1.0,False,0
 chr10_012409992,keep,,False,none,0,0.0,44.0,False,,False,False,False,False,chr10,12409895,12410144,18,1.0,False,0
 chr10_012447612,keep,,False,none,0,0.0,85.0,True,,False,False,False,False,chr10,12447449,12447698,20,1.0,False,0
-chr10_012464048,exclude,multicopy,True,samples_only,0,0.4014,142.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr10,12463863,12464112,27,1.0,False,0
+chr10_012464048,exclude,multicopy,True,samples_only,0,0.4014,142.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr10,12463863,12464112,27,1.0,False,0
 chr10_012770721,keep,,False,none,0,0.0312,64.0,True,,False,False,False,False,chr10,12770519,12770768,18,1.0,False,5
 chr10_012964589,keep,,False,none,2,0.1359,103.0,True,,False,False,False,False,chr10,12964413,12964662,23,0.609,False,2
 chr10_013067229,keep,,False,none,0,0.0,77.0,True,,False,False,False,False,chr10,13067127,13067376,10,1.0,False,0
-chr10_013207867,exclude,multicopy,True,both,12,0.8471,157.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr10,13207784,13208033,262,0.118,False,12
+chr10_013207867,exclude,multicopy,True,both,12,0.8471,157.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr10,13207784,13208033,262,0.118,False,12
 chr10_013300407,keep,,False,none,0,0.0,62.0,True,,False,False,False,False,chr10,13300370,13300619,15,0.933,False,0
 chr10_013508958,keep,,False,none,0,0.0,138.0,True,,False,False,False,False,chr10,13508890,13509139,26,1.0,False,0
 chr10_013568270,keep,,False,none,0,0.0,148.0,True,,False,False,False,False,chr10,13568237,13568486,12,1.0,False,0
@@ -1604,7 +1604,7 @@ chr10_023020806,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr10,
 chr10_023152570,keep,,False,none,0,0.0,150.0,True,,False,False,False,False,chr10,23152383,23152632,6,1.0,False,1
 chr10_023222899,keep,,False,none,0,0.0,111.0,True,,False,False,False,False,chr10,23222846,23223095,15,1.0,False,0
 chr10_023285890,keep,,False,none,0,0.0,135.0,True,,False,False,False,False,chr10,23285714,23285963,20,1.0,False,0
-chr10_023324264,exclude,multicopy,True,samples_only,0,0.3145,124.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr10,23324207,23324456,25,1.0,False,0
+chr10_023324264,exclude,multicopy,True,samples_only,0,0.3145,124.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr10,23324207,23324456,25,1.0,False,0
 chr10_023372834,keep,,False,none,0,0.0,20.0,False,,False,False,False,False,chr10,23372742,23372991,5,1.0,False,0
 chr10_023429641,keep,,False,none,0,0.0,59.0,True,,False,False,False,False,chr10,23429581,23429830,7,1.0,False,0
 chr11_000542952,keep,,False,none,0,0.0,99.0,True,,False,False,False,False,chr11,542848,543097,13,1.0,False,0
@@ -1612,7 +1612,7 @@ chr11_000601156,keep,,False,none,0,0.0,79.0,True,,False,False,False,False,chr11,
 chr11_000691158,keep,,False,none,0,0.0,20.0,False,,False,False,False,False,chr11,691061,691310,2,1.0,False,0
 chr11_001025577,keep,,False,none,0,0.0,69.0,True,,False,False,False,False,chr11,1025501,1025750,11,1.0,False,0
 chr11_001146384,keep,,False,none,0,0.0,132.0,True,,False,False,False,False,chr11,1146216,1146465,48,1.0,False,0
-chr11_001183569,exclude,multicopy,True,samples_only,0,0.4074,135.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr11,1183480,1183729,27,1.0,False,0
+chr11_001183569,exclude,multicopy,True,samples_only,0,0.4074,135.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr11,1183480,1183729,27,1.0,False,0
 chr11_001442687,keep,,False,none,0,0.0,44.0,False,,False,False,False,False,chr11,1442600,1442849,22,1.0,False,0
 chr11_001857335,keep,,False,none,0,0.0,151.0,True,,False,False,False,False,chr11,1857185,1857434,10,1.0,False,1
 chr11_001964805,keep,,False,none,0,0.0,77.0,True,,False,False,False,False,chr11,1964761,1965010,7,1.0,False,0
@@ -1629,12 +1629,12 @@ chr11_003103840,keep,,False,none,0,0.0,129.0,True,,False,False,False,False,chr11
 chr11_003189589,keep,,False,none,0,0.0,104.0,True,,False,False,False,False,chr11,3189422,3189671,20,1.0,False,0
 chr11_003263224,keep,,False,none,0,,0.0,False,,False,False,False,False,chr11,3263062,3263311,13,1.0,False,0
 chr11_003580622,keep,,False,none,0,0.0,100.0,True,,False,False,False,False,chr11,3580464,3580713,11,1.0,False,0
-chr11_003792190,exclude,multicopy,True,samples_only,0,0.2533,150.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr11,3791982,3792231,28,1.0,False,0
+chr11_003792190,exclude,multicopy,True,samples_only,0,0.2533,150.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr11,3791982,3792231,28,1.0,False,0
 chr11_003807804,keep,,False,none,0,0.0,74.0,True,,False,False,False,False,chr11,3807628,3807877,17,1.0,False,0
 chr11_003881254,keep,,False,none,0,0.0,81.0,True,,False,False,False,False,chr11,3881074,3881323,19,1.0,False,0
 chr11_003938533,keep,,False,none,0,,0.0,False,,False,False,False,False,chr11,3938456,3938705,0,,False,0
 chr11_004102188,keep,,False,none,0,0.0,114.0,True,,False,False,False,False,chr11,4102046,4102295,10,1.0,False,0
-chr11_004337397,exclude,multicopy,True,samples_only,0,0.3571,70.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr11,4337247,4337496,35,1.0,False,0
+chr11_004337397,exclude,multicopy,True,samples_only,0,0.3571,70.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr11,4337247,4337496,35,1.0,False,0
 chr11_004359150,keep,,False,none,0,0.0,47.0,False,,False,False,False,False,chr11,4359044,4359293,11,1.0,False,0
 chr11_004375835,keep,,False,none,0,0.0,3.0,False,,False,False,False,False,chr11,4375631,4375880,7,1.0,False,0
 chr11_004501356,keep,,False,none,0,0.0,132.0,True,,False,False,False,False,chr11,4501282,4501531,34,1.0,False,0
@@ -1671,13 +1671,13 @@ chr11_008650063,keep,,False,none,0,0.0,65.0,True,,False,False,False,False,chr11,
 chr11_008916956,keep,,False,none,0,0.0,121.0,True,,False,False,False,False,chr11,8916879,8917128,22,1.0,False,0
 chr11_008976698,keep,,False,none,0,0.0,136.0,True,,False,False,False,False,chr11,8976530,8976779,17,1.0,False,0
 chr11_009014143,keep,,False,none,0,0.0,121.0,True,,False,False,False,False,chr11,9014089,9014338,55,1.0,False,0
-chr11_009648408,exclude,multicopy,True,samples_only,1,0.3567,157.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr11,9648215,9648464,49,0.653,False,2
+chr11_009648408,exclude,multicopy,True,samples_only,1,0.3567,157.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr11,9648215,9648464,49,0.653,False,2
 chr11_009660979,keep,,False,none,0,0.0,22.0,False,,False,False,False,False,chr11,9660758,9661007,13,1.0,False,0
 chr11_009798821,keep,,False,none,0,0.0,140.0,True,,False,False,False,False,chr11,9798721,9798970,12,1.0,False,0
 chr11_009839424,keep,,False,none,0,0.0,105.0,True,,False,False,False,False,chr11,9839380,9839629,13,1.0,False,0
 chr11_010241613,keep,,False,none,0,0.0,139.0,True,,False,False,False,False,chr11,10241414,10241663,22,1.0,False,0
 chr11_010304641,keep,,False,none,0,0.0,56.0,True,,False,False,False,False,chr11,10304433,10304682,24,1.0,False,0
-chr11_010432220,exclude,multicopy,True,samples_only,1,0.4872,156.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr11,10432116,10432365,51,0.529,False,1
+chr11_010432220,exclude,multicopy,True,samples_only,1,0.4872,156.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr11,10432116,10432365,51,0.529,False,1
 chr11_010473222,keep,,False,none,1,0.0,64.0,True,,False,False,False,False,chr11,10473166,10473415,31,0.968,False,0
 chr11_010839663,keep,,False,none,0,0.0,95.0,True,,False,False,False,False,chr11,10839503,10839752,26,1.0,False,1
 chr11_010901869,keep,,False,none,0,0.0,131.0,True,,False,False,False,False,chr11,10901675,10901924,17,1.0,False,0
@@ -1690,16 +1690,16 @@ chr11_012383935,keep,,False,none,1,0.2066,121.0,True,,False,False,False,False,ch
 chr11_012405386,keep,,False,none,0,,0.0,False,,False,False,False,False,chr11,12405299,12405548,7,1.0,False,0
 chr11_012573990,keep,,False,none,0,0.0,112.0,True,,False,False,False,False,chr11,12573800,12574049,15,1.0,False,0
 chr11_012661939,keep,,False,none,0,0.0,64.0,True,,False,False,False,False,chr11,12661781,12662030,10,1.0,False,0
-chr11_012730488,exclude,multicopy,True,samples_only,4,0.4795,73.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr11,12730409,12730658,26,0.038,False,1
+chr11_012730488,exclude,multicopy,True,samples_only,4,0.4795,73.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr11,12730409,12730658,26,0.038,False,1
 chr11_012934242,keep,,False,none,0,0.0,88.0,True,,False,False,False,False,chr11,12934057,12934306,10,1.0,False,0
-chr11_013022089,exclude,multicopy,True,both,5,0.7778,81.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr11,13022058,13022307,139,0.309,False,5
+chr11_013022089,exclude,multicopy,True,both,5,0.7778,81.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr11,13022058,13022307,139,0.309,False,5
 chr11_013234950,keep,,False,none,0,0.0,63.0,True,,False,False,False,False,chr11,13234735,13234984,18,1.0,False,0
 chr11_013280858,keep,,False,none,0,,0.0,False,,False,False,False,False,chr11,13280682,13280931,12,1.0,False,0
 chr11_013284870,keep,,False,none,0,0.0,108.0,True,,False,False,False,False,chr11,13284652,13284901,7,1.0,False,7
 chr11_013333181,keep,,False,none,0,0.0,67.0,True,,False,False,False,False,chr11,13333038,13333287,46,1.0,False,0
 chr11_013352528,keep,,False,none,0,0.0,113.0,True,,False,False,False,False,chr11,13352457,13352706,7,1.0,False,0
 chr11_014302788,keep,,False,none,0,0.0192,52.0,True,,False,False,False,False,chr11,14302605,14302854,62,1.0,False,0
-chr11_014569748,exclude,multicopy,True,both,98,0.7643,140.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr11,14569717,14569966,1066,0.033,False,4
+chr11_014569748,exclude,multicopy,True,both,99,0.7643,140.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr11,14569717,14569966,1066,0.033,False,4
 chr11_014847069,keep,,False,none,0,0.0,132.0,True,,False,False,False,False,chr11,14847032,14847281,22,1.0,False,0
 chr11_014857996,keep,,False,none,0,0.0,19.0,False,,False,False,False,False,chr11,14857947,14858196,5,1.0,False,0
 chr11_014968052,keep,,False,none,0,0.0,34.0,False,,False,False,False,False,chr11,14967988,14968237,12,1.0,False,0
@@ -1733,12 +1733,12 @@ chr11_018872286,keep,,False,none,0,0.0,141.0,True,,False,False,False,False,chr11
 chr11_018910797,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr11,18910602,18910851,22,0.773,False,0
 chr11_019195163,keep,,False,none,0,0.0,47.0,False,,False,False,False,False,chr11,19195132,19195381,8,1.0,False,0
 chr11_019470619,keep,,False,none,0,0.0,136.0,True,,False,False,False,False,chr11,19470430,19470679,28,1.0,False,0
-chr11_019479232,exclude,multicopy,True,samples_only,2,0.2857,77.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr11,19479124,19479373,35,0.314,False,0
+chr11_019479232,exclude,multicopy,True,samples_only,2,0.2857,77.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr11,19479124,19479373,35,0.314,False,0
 chr11_019766341,keep,,False,none,0,,0.0,False,,False,False,False,False,chr11,19766184,19766433,5,1.0,False,0
 chr11_019978638,keep,,False,none,0,0.0,19.0,False,,False,False,False,False,chr11,19978487,19978736,12,1.0,False,0
 chr11_020063683,keep,,False,none,0,0.0,115.0,True,,False,False,False,False,chr11,20063468,20063717,19,1.0,False,0
 chr11_020085271,keep,,False,none,0,0.0,29.0,False,,False,False,False,False,chr11,20085108,20085357,12,1.0,False,1
-chr11_020115217,exclude,multicopy,True,samples_only,1,0.3871,62.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr11,20115138,20115387,28,0.25,False,2
+chr11_020115217,exclude,multicopy,True,samples_only,1,0.3871,62.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr11,20115138,20115387,28,0.25,False,2
 chr12_000015147,keep,,False,none,0,0.0,120.0,True,,False,False,False,False,chr12,15122,15371,28,1.0,False,0
 chr12_000390499,keep,,False,none,0,0.0,99.0,True,,False,False,False,False,chr12,390325,390574,19,1.0,False,0
 chr12_000469056,keep,,False,none,0,0.0,54.0,True,,False,False,False,False,chr12,469013,469262,39,0.949,False,0
@@ -1750,7 +1750,7 @@ chr12_001201085,keep,,False,none,0,0.0,94.0,True,,False,False,False,False,chr12,
 chr12_001367946,keep,,False,none,0,0.0,17.0,False,,False,False,False,False,chr12,1367741,1367990,1,1.0,False,0
 chr12_001439417,keep,,False,none,0,0.0,96.0,True,,False,False,False,False,chr12,1439354,1439603,7,1.0,False,0
 chr12_001524762,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr12,1524618,1524867,9,1.0,False,0
-chr12_001709327,exclude,multicopy,True,both,18,0.9543,175.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr12,1709146,1709395,192,0.161,False,22
+chr12_001709327,exclude,multicopy,True,both,18,0.9543,175.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr12,1709146,1709395,192,0.161,False,22
 chr12_001740945,keep,,False,none,1,0.0,106.0,True,,False,False,False,False,chr12,1740895,1741144,15,0.933,False,1
 chr12_001837635,keep,,False,none,0,0.1589,107.0,True,,False,False,False,False,chr12,1837442,1837691,19,1.0,False,0
 chr12_002001704,keep,,False,none,0,0.0,116.0,True,,False,False,False,False,chr12,2001500,2001749,21,1.0,False,0
@@ -1785,7 +1785,7 @@ chr12_005533620,keep,,False,none,0,0.0,139.0,True,,False,False,False,False,chr12
 chr12_005569519,keep,,False,none,0,0.0,100.0,True,,False,False,False,False,chr12,5569341,5569590,36,1.0,False,0
 chr12_005598762,keep,,False,none,0,0.0,56.0,True,,False,False,False,False,chr12,5598558,5598807,14,0.857,False,0
 chr12_005679346,keep,,False,none,0,0.1359,103.0,True,,False,False,False,False,chr12,5679162,5679411,15,1.0,False,0
-chr12_005790869,exclude,multicopy,True,samples_only,3,0.4191,136.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr12,5790663,5790912,30,0.033,False,3
+chr12_005790869,exclude,multicopy,True,samples_only,3,0.4191,136.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr12,5790663,5790912,30,0.033,False,3
 chr12_005985372,keep,,False,none,0,0.0,125.0,True,,False,False,False,False,chr12,5985155,5985404,31,1.0,False,0
 chr12_006104518,keep,,False,none,0,0.0,132.0,True,,False,False,False,False,chr12,6104427,6104676,17,1.0,False,0
 chr12_006185006,keep,,False,none,0,0.0,101.0,True,,False,False,False,False,chr12,6184790,6185039,24,1.0,False,0
@@ -1833,9 +1833,9 @@ chr12_013423189,keep,,False,none,0,0.0,117.0,True,,False,False,False,False,chr12
 chr12_013552499,keep,,False,none,0,0.0,95.0,True,,False,False,False,False,chr12,13552406,13552655,19,1.0,False,0
 chr12_013588092,keep,,False,none,0,0.0,6.0,False,,False,False,False,False,chr12,13588012,13588261,2,1.0,False,0
 chr12_013703738,keep,,False,none,0,0.0,37.0,False,,False,False,False,False,chr12,13703518,13703767,19,1.0,False,0
-chr12_013768681,exclude,multicopy,True,samples_only,4,0.663,92.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr12,13768469,13768718,149,0.617,False,7
+chr12_013768681,exclude,multicopy,True,samples_only,4,0.663,92.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr12,13768469,13768718,149,0.617,False,7
 chr12_013882360,keep,,False,none,0,0.0,39.0,False,,False,False,False,False,chr12,13882214,13882463,8,1.0,False,0
-chr12_014999682,exclude,multicopy,True,samples_only,4,0.9157,166.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr12,14999636,14999885,113,0.195,False,4
+chr12_014999682,exclude,multicopy,True,samples_only,4,0.9157,166.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr12,14999636,14999885,113,0.195,False,4
 chr12_015214995,keep,,False,none,0,0.0,115.0,True,,False,False,False,False,chr12,15214823,15215072,37,1.0,False,0
 chr12_015217877,keep,,False,none,0,0.0,164.0,True,,False,False,False,False,chr12,15217718,15217967,18,1.0,False,0
 chr12_015428772,keep,,False,none,0,0.2232,112.0,True,,False,False,False,False,chr12,15428670,15428919,23,1.0,False,0
@@ -1846,11 +1846,11 @@ chr12_016002494,keep,,False,none,0,0.0,101.0,True,,False,False,False,False,chr12
 chr12_016376667,keep,,False,none,0,0.0,42.0,False,,False,False,False,False,chr12,16376614,16376863,13,1.0,False,0
 chr12_016378454,keep,,False,none,0,0.0,124.0,True,,False,False,False,False,chr12,16378373,16378622,16,1.0,False,0
 chr12_016383838,keep,,False,none,0,0.0,80.0,True,,False,False,False,False,chr12,16383785,16384034,16,1.0,False,0
-chr12_016755731,exclude,multicopy,True,samples_only,1,0.3814,97.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr12,16755695,16755944,45,0.733,False,0
+chr12_016755731,exclude,multicopy,True,samples_only,1,0.3814,97.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr12,16755695,16755944,45,0.733,False,0
 chr12_016889586,keep,,False,none,0,0.0185,54.0,True,,False,False,False,False,chr12,16889410,16889659,41,1.0,False,0
-chr12_017030346,exclude,multicopy,True,samples_only,3,0.4567,127.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr12,17030183,17030432,38,0.526,False,10
+chr12_017030346,exclude,multicopy,True,samples_only,3,0.4567,127.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr12,17030183,17030432,38,0.526,False,10
 chr12_017101245,keep,,False,none,0,0.0,5.0,False,,False,False,False,False,chr12,17101042,17101291,1,1.0,False,0
-chr12_017156423,exclude,multicopy,True,both,9,0.7778,144.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr12,17156200,17156449,62,0.258,False,22
+chr12_017156423,exclude,multicopy,True,both,9,0.7778,144.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr12,17156200,17156449,62,0.258,False,22
 chr12_017226230,keep,,False,none,0,0.0,147.0,True,,False,False,False,False,chr12,17226130,17226379,18,1.0,False,0
 chr12_017271849,keep,,False,none,2,0.198,101.0,True,,False,False,False,False,chr12,17271766,17272015,53,0.264,False,0
 chr12_018425856,keep,,False,none,0,0.0,67.0,True,,False,False,False,False,chr12,18425821,18426070,23,1.0,False,0
@@ -1858,7 +1858,7 @@ chr12_018507057,keep,,False,none,0,0.0,1.0,False,,False,False,False,False,chr12,
 chr12_018628478,keep,,False,none,0,0.0,99.0,True,,False,False,False,False,chr12,18628327,18628576,8,1.0,False,0
 chr12_018741623,keep,,False,none,0,0.0,102.0,True,,False,False,False,False,chr12,18741416,18741665,16,1.0,False,0
 chr12_018779562,keep,,False,none,0,0.0,121.0,True,,False,False,False,False,chr12,18779521,18779770,40,1.0,False,0
-chr12_018891087,exclude,multicopy,True,samples_only,0,0.2576,66.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr12,18890876,18891125,28,1.0,False,1
+chr12_018891087,exclude,multicopy,True,samples_only,0,0.2576,66.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr12,18890876,18891125,28,1.0,False,1
 chr12_019037872,keep,,False,none,0,0.0,118.0,True,,False,False,False,False,chr12,19037705,19037954,27,1.0,False,0
 chr12_019466720,keep,,False,none,0,0.0,108.0,True,,False,False,False,False,chr12,19466562,19466811,11,1.0,False,0
 chr12_019528528,keep,,False,none,0,0.0,106.0,True,,False,False,False,False,chr12,19528428,19528677,13,1.0,False,0
@@ -1885,7 +1885,7 @@ chr12_022805014,keep,,False,none,0,0.0,106.0,True,,False,False,False,False,chr12
 chr12_022811254,keep,,False,none,0,0.0,51.0,True,,False,False,False,False,chr12,22811198,22811447,6,1.0,False,0
 chr12_022868900,keep,,False,none,0,0.0,1.0,False,,False,False,False,False,chr12,22868723,22868972,0,,False,0
 chr12_023341468,keep,,False,none,1,0.2083,48.0,False,,False,False,False,False,chr12,23341291,23341540,22,0.545,False,1
-chr12_023364307,exclude,multicopy,True,samples_only,0,0.3206,131.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr12,23364124,23364373,18,1.0,False,0
+chr12_023364307,exclude,multicopy,True,samples_only,0,0.3206,131.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr12,23364124,23364373,18,1.0,False,0
 chr12_023430054,keep,,False,none,0,0.0,20.0,False,,False,False,False,False,chr12,23430008,23430257,7,1.0,False,0
 chr12_023431916,keep,,False,none,0,0.0,62.0,True,,False,False,False,False,chr12,23431831,23432080,32,1.0,False,0
 chr12_023572750,keep,,False,none,0,0.0,101.0,True,,False,False,False,False,chr12,23572557,23572806,14,1.0,False,0
@@ -1942,11 +1942,11 @@ chr13_005892687,keep,,False,none,0,0.0,126.0,True,,False,False,False,False,chr13
 chr13_005949531,keep,,False,none,0,0.0,28.0,False,,False,False,False,False,chr13,5949346,5949595,2,1.0,False,0
 chr13_006119954,keep,,False,none,0,0.0,137.0,True,,False,False,False,False,chr13,6119801,6120050,20,1.0,False,0
 chr13_006219039,keep,,False,none,0,0.0,69.0,True,,False,False,False,False,chr13,6218982,6219231,5,1.0,False,0
-chr13_006339640,exclude,multicopy,True,samples_only,0,0.5359,153.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr13,6339554,6339803,129,1.0,False,0
+chr13_006339640,exclude,multicopy,True,samples_only,0,0.5359,153.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr13,6339554,6339803,129,1.0,False,0
 chr13_006697422,keep,,False,none,0,0.0,69.0,True,,False,False,False,False,chr13,6697346,6697595,29,1.0,False,0
 chr13_006966767,keep,,False,none,0,0.0,31.0,False,,False,False,False,False,chr13,6966742,6966991,9,1.0,False,0
 chr13_006988052,keep,,False,none,0,0.2,100.0,True,,False,False,False,False,chr13,6988024,6988273,58,1.0,False,0
-chr13_006988757,exclude,multicopy,True,samples_only,1,0.2787,122.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr13,6988665,6988914,26,0.615,False,1
+chr13_006988757,exclude,multicopy,True,samples_only,1,0.2787,122.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr13,6988665,6988914,26,0.615,False,1
 chr13_007054877,keep,,False,none,0,0.0,89.0,True,,False,False,False,False,chr13,7054666,7054915,18,1.0,False,0
 chr13_007081112,keep,,False,none,0,0.0,114.0,True,,False,False,False,False,chr13,7080928,7081177,15,1.0,False,0
 chr13_007734187,keep,,False,none,0,0.0,109.0,True,,False,False,False,False,chr13,7734116,7734365,39,1.0,False,0
@@ -2003,7 +2003,7 @@ chr13_018210246,keep,,False,none,0,0.0,10.0,False,,False,False,False,False,chr13
 chr13_018218422,keep,,False,none,0,0.0,104.0,True,,False,False,False,False,chr13,18218259,18218508,15,1.0,False,0
 chr13_018346674,keep,,False,none,0,0.0,137.0,True,,False,False,False,False,chr13,18346644,18346893,25,1.0,False,0
 chr13_018358028,keep,,False,none,0,0.0,89.0,True,,False,False,False,False,chr13,18357964,18358213,20,1.0,False,0
-chr13_018759409,exclude,multicopy,True,both,19,0.5357,112.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr13,18759346,18759595,126,0.198,False,25
+chr13_018759409,exclude,multicopy,True,both,19,0.5357,112.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr13,18759346,18759595,126,0.198,False,25
 chr13_018901828,keep,,False,none,0,0.0,20.0,False,,False,False,False,False,chr13,18901683,18901932,6,1.0,False,0
 chr13_018942886,keep,,False,none,0,0.0,49.0,False,,False,False,False,False,chr13,18942781,18943030,25,1.0,False,0
 chr13_019000173,keep,,False,none,0,0.0,136.0,True,,False,False,False,False,chr13,19000123,19000372,30,1.0,False,2
@@ -2048,10 +2048,10 @@ chr13_025811284,keep,,False,none,0,,0.0,False,,False,False,False,False,chr13,258
 chr13_025937777,keep,,False,none,0,0.0236,127.0,True,,False,False,False,False,chr13,25937611,25937860,38,1.0,False,0
 chr13_025991717,keep,,False,none,0,0.0,124.0,True,,False,False,False,False,chr13,25991659,25991908,16,1.0,False,0
 chr13_026016052,keep,,False,none,0,0.0,53.0,True,,False,False,False,False,chr13,26015849,26016098,1,1.0,False,0
-chr13_026597161,exclude,multicopy,True,samples_only,0,0.3043,138.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr13,26596972,26597221,34,1.0,False,0
+chr13_026597161,exclude,multicopy,True,samples_only,0,0.3043,138.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr13,26596972,26597221,34,1.0,False,0
 chr13_026646747,keep,,False,none,0,0.0,120.0,True,,False,False,False,False,chr13,26646529,26646778,31,1.0,False,0
-chr13_026940245,exclude,multicopy,True,samples_only,1,0.2785,79.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr13,26940179,26940428,41,0.976,False,1
-chr13_026951944,exclude,multicopy,True,samples_only,0,0.4203,138.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr13,26951792,26952041,18,1.0,False,0
+chr13_026940245,exclude,multicopy,True,samples_only,1,0.2785,79.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr13,26940179,26940428,41,0.976,False,1
+chr13_026951944,exclude,multicopy,True,samples_only,0,0.4203,138.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr13,26951792,26952041,18,1.0,False,0
 chr13_026989272,keep,,False,none,0,0.0,13.0,False,,False,False,False,False,chr13,26989190,26989439,0,,False,0
 chr13_027057789,keep,,False,none,0,0.0,90.0,True,,False,False,False,False,chr13,27057620,27057869,11,1.0,False,0
 chr13_027197403,keep,,False,none,0,0.0,8.0,False,,False,False,False,False,chr13,27197212,27197461,0,,False,0
@@ -2084,7 +2084,7 @@ chr14_001593532,keep,,False,none,0,0.0,142.0,True,,False,False,False,False,chr14
 chr14_001714377,keep,,False,none,0,0.0,59.0,True,,False,False,False,False,chr14,1714213,1714462,14,1.0,False,0
 chr14_001745917,keep,,False,none,0,0.0,89.0,True,,False,False,False,False,chr14,1745838,1746087,16,1.0,False,0
 chr14_001806332,keep,,False,none,0,,0.0,False,,False,False,False,False,chr14,1806190,1806439,9,1.0,False,0
-chr14_001932985,exclude,multicopy,True,samples_only,0,0.5948,116.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr14,1932760,1933009,58,1.0,False,0
+chr14_001932985,exclude,multicopy,True,samples_only,0,0.5948,116.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr14,1932760,1933009,58,1.0,False,0
 chr14_002055250,keep,,False,none,0,0.0,115.0,True,,False,False,False,False,chr14,2055088,2055337,24,1.0,False,0
 chr14_002469198,keep,,False,none,0,0.1591,132.0,True,,False,False,False,False,chr14,2468999,2469248,21,1.0,False,0
 chr14_002736329,keep,,False,none,0,,0.0,False,,False,False,False,False,chr14,2736246,2736495,19,1.0,False,0
@@ -2119,13 +2119,13 @@ chr14_006592692,keep,,False,none,0,0.0,124.0,True,,False,False,False,False,chr14
 chr14_006640631,keep,,False,none,0,0.0,134.0,True,,False,False,False,False,chr14,6640421,6640670,25,1.0,False,0
 chr14_007174167,keep,,False,none,0,0.1958,143.0,True,,False,False,False,False,chr14,7174023,7174272,15,1.0,False,1
 chr14_007536311,keep,,False,none,0,0.0,12.0,False,,False,False,False,False,chr14,7536270,7536519,56,1.0,False,0
-chr14_007588342,exclude,multicopy,True,samples_only,0,0.2593,135.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr14,7588161,7588410,38,1.0,False,0
+chr14_007588342,exclude,multicopy,True,samples_only,0,0.2593,135.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr14,7588161,7588410,38,1.0,False,0
 chr14_007624685,keep,,False,none,0,0.0,99.0,True,,False,False,False,False,chr14,7624535,7624784,9,1.0,False,0
 chr14_007745959,keep,,False,none,0,0.0094,106.0,True,,False,False,False,False,chr14,7745814,7746063,35,1.0,False,0
 chr14_007777806,keep,,False,none,0,0.0,125.0,True,,False,False,False,False,chr14,7777763,7778012,22,1.0,False,0
 chr14_007839971,keep,,False,none,0,0.0,120.0,True,,False,False,False,False,chr14,7839875,7840124,13,1.0,False,0
 chr14_008308158,keep,,False,none,0,0.0,65.0,True,,False,False,False,False,chr14,8308009,8308258,10,1.0,False,0
-chr14_008311807,exclude,multicopy,True,samples_only,0,0.25,56.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr14,8311637,8311886,18,1.0,False,0
+chr14_008311807,exclude,multicopy,True,samples_only,0,0.25,56.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr14,8311637,8311886,18,1.0,False,0
 chr14_008515169,keep,,False,none,0,0.0,103.0,True,,False,False,False,False,chr14,8514952,8515201,15,1.0,False,0
 chr14_008532728,keep,,False,none,0,0.0,87.0,True,,False,False,False,False,chr14,8532563,8532812,17,1.0,False,0
 chr14_008844649,keep,,False,none,0,0.0,64.0,True,,False,False,False,False,chr14,8844497,8844746,10,1.0,False,0
@@ -2161,7 +2161,7 @@ chr14_013909103,keep,,False,none,0,0.0,48.0,False,,False,False,False,False,chr14
 chr14_013963869,keep,,False,none,0,0.0,90.0,True,,False,False,False,False,chr14,13963680,13963929,18,1.0,False,0
 chr14_014078295,keep,,False,none,1,0.0,96.0,True,,False,False,False,False,chr14,14078187,14078436,42,0.976,False,0
 chr14_014227766,keep,,False,none,0,0.0,31.0,False,,False,False,False,False,chr14,14227622,14227871,17,1.0,False,0
-chr14_014755981,exclude,multicopy,True,samples_only,0,0.252,123.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr14,14755799,14756048,22,1.0,False,0
+chr14_014755981,exclude,multicopy,True,samples_only,0,0.252,123.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr14,14755799,14756048,22,1.0,False,0
 chr14_014862967,keep,,False,none,0,,0.0,False,,False,False,False,False,chr14,14862866,14863115,16,1.0,False,0
 chr14_014885461,keep,,False,none,0,0.0,61.0,True,,False,False,False,False,chr14,14885295,14885544,12,1.0,False,1
 chr14_015623305,keep,,False,none,0,,0.0,False,,False,False,False,False,chr14,15623250,15623499,1,1.0,False,0
@@ -2200,7 +2200,7 @@ chr14_021019434,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr14,
 chr14_021054000,keep,,False,none,0,0.0,114.0,True,,False,False,False,False,chr14,21053950,21054199,12,1.0,False,0
 chr14_021114028,keep,,False,none,0,0.0,68.0,True,,False,False,False,False,chr14,21113805,21114054,6,1.0,False,0
 chr14_021336231,keep,,False,none,0,0.0,61.0,True,,False,False,False,False,chr14,21336077,21336326,28,1.0,False,0
-chr14_021478286,exclude,multicopy,True,samples_only,1,0.5845,142.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr14,21478233,21478482,47,0.383,False,1
+chr14_021478286,exclude,multicopy,True,samples_only,1,0.5845,142.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr14,21478233,21478482,47,0.383,False,1
 chr14_021821065,keep,,False,none,0,0.0,105.0,True,,False,False,False,False,chr14,21820881,21821130,3,1.0,False,0
 chr14_022168331,keep,,False,none,0,0.0,55.0,True,,False,False,False,False,chr14,22168279,22168528,7,1.0,False,0
 chr14_022405695,keep,,False,none,0,0.0,92.0,True,,False,False,False,False,chr14,22405647,22405896,12,1.0,False,0
@@ -2264,21 +2264,21 @@ chr15_001104795,keep,,False,none,0,0.0,54.0,True,,False,False,False,False,chr15,
 chr15_001639939,keep,,False,none,0,0.0,147.0,True,,False,False,False,False,chr15,1639743,1639992,19,1.0,False,0
 chr15_001719220,keep,,False,none,0,0.0,128.0,True,,False,False,False,False,chr15,1719045,1719294,20,1.0,False,0
 chr15_001751604,keep,,False,none,0,0.0,96.0,True,,False,False,False,False,chr15,1751509,1751758,9,1.0,False,0
-chr15_001928237,exclude,multicopy,True,samples_only,2,0.6013,153.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr15,1928133,1928382,54,0.37,False,2
+chr15_001928237,exclude,multicopy,True,samples_only,2,0.6013,153.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr15,1928133,1928382,54,0.37,False,2
 chr15_001975584,keep,,False,none,0,0.0784,51.0,True,,False,False,False,False,chr15,1975549,1975798,25,1.0,False,0
 chr15_002233549,keep,,False,none,0,0.0,4.0,False,,False,False,False,False,chr15,2233353,2233602,6,1.0,False,2
 chr15_002380254,keep,,False,none,0,0.0,15.0,False,,False,False,False,False,chr15,2380106,2380355,19,1.0,False,0
-chr15_002717348,exclude,multicopy,True,samples_only,1,0.3731,134.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr15,2717195,2717444,56,0.839,False,0
+chr15_002717348,exclude,multicopy,True,samples_only,1,0.3731,134.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr15,2717195,2717444,56,0.839,False,0
 chr15_002868330,keep,,False,none,0,0.0,120.0,True,,False,False,False,False,chr15,2868230,2868479,20,1.0,False,0
 chr15_002930466,keep,,False,none,0,0.0,73.0,True,,False,False,False,False,chr15,2930264,2930513,25,1.0,False,0
 chr15_002943339,keep,,False,none,0,0.0,129.0,True,,False,False,False,False,chr15,2943195,2943444,16,1.0,False,0
 chr15_003287191,keep,,False,none,0,0.0,42.0,False,,False,False,False,False,chr15,3287026,3287275,5,1.0,False,2
-chr15_003381286,exclude,multicopy,True,samples_only,3,0.6216,74.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr15,3381086,3381335,40,0.1,False,3
+chr15_003381286,exclude,multicopy,True,samples_only,3,0.6216,74.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr15,3381086,3381335,40,0.1,False,3
 chr15_003421372,keep,,False,none,0,0.0217,46.0,False,,False,False,False,False,chr15,3421226,3421475,5,1.0,False,0
 chr15_003490588,keep,,False,none,0,0.0,40.0,False,,False,False,False,False,chr15,3490444,3490693,3,1.0,False,0
-chr15_004358229,exclude,multicopy,True,samples_only,4,0.4109,129.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr15,4358036,4358285,74,0.014,False,9
-chr15_004862586,exclude,multicopy,True,samples_only,4,0.7554,139.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr15,4862478,4862727,81,0.358,False,1
-chr15_004987905,exclude,multicopy,True,samples_only,0,0.2817,71.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr15,4987689,4987938,24,1.0,False,1
+chr15_004358229,exclude,multicopy,True,samples_only,4,0.4109,129.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr15,4358036,4358285,74,0.014,False,9
+chr15_004862586,exclude,multicopy,True,samples_only,4,0.7554,139.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr15,4862478,4862727,81,0.358,False,1
+chr15_004987905,exclude,multicopy,True,samples_only,0,0.2817,71.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr15,4987689,4987938,24,1.0,False,1
 chr15_005174749,keep,,False,none,1,0.0,64.0,True,,False,False,False,False,chr15,5174585,5174834,24,0.917,False,1
 chr15_005201220,keep,,False,none,0,,0.0,False,,False,False,False,False,chr15,5201019,5201268,6,1.0,False,0
 chr15_005253084,keep,,False,none,0,0.0,74.0,True,,False,False,False,False,chr15,5252984,5253233,7,1.0,False,0
@@ -2289,7 +2289,7 @@ chr15_006445439,keep,,False,none,1,0.1354,96.0,True,,False,False,False,False,chr
 chr15_006458112,keep,,False,none,0,0.0,101.0,True,,False,False,False,False,chr15,6457935,6458184,18,1.0,False,0
 chr15_006648094,keep,,False,none,0,0.0667,60.0,True,,False,False,False,False,chr15,6647898,6648147,16,1.0,False,0
 chr15_006666447,keep,,False,none,0,0.0,57.0,True,,False,False,False,False,chr15,6666233,6666482,19,1.0,False,0
-chr15_006727616,exclude,multicopy,True,samples_only,1,0.4068,59.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr15,6727395,6727644,9,0.444,False,1
+chr15_006727616,exclude,multicopy,True,samples_only,1,0.4068,59.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr15,6727395,6727644,9,0.444,False,1
 chr15_006944007,keep,,False,none,0,0.0,35.0,False,,False,False,False,False,chr15,6943825,6944074,12,1.0,False,1
 chr15_007007635,keep,,False,none,0,0.0,101.0,True,,False,False,False,False,chr15,7007602,7007851,17,1.0,False,0
 chr15_007837438,keep,,False,none,0,0.0,140.0,True,,False,False,False,False,chr15,7837297,7837546,16,1.0,False,0
@@ -2299,7 +2299,7 @@ chr15_007910379,keep,,False,none,0,0.0,44.0,False,,False,False,False,False,chr15
 chr15_007910919,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr15,7910727,7910976,11,1.0,False,0
 chr15_008051134,keep,,False,none,0,0.0,92.0,True,,False,False,False,False,chr15,8050931,8051180,11,1.0,False,0
 chr15_008267259,keep,,False,none,0,0.0,121.0,True,,False,False,False,False,chr15,8267151,8267400,31,1.0,False,0
-chr15_008357734,exclude,multicopy,True,samples_only,1,0.2909,55.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr15,8357696,8357945,26,0.808,False,1
+chr15_008357734,exclude,multicopy,True,samples_only,1,0.2909,55.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr15,8357696,8357945,26,0.808,False,1
 chr15_008525076,keep,,False,none,0,0.028,107.0,True,,False,False,False,False,chr15,8524891,8525140,23,0.696,False,0
 chr15_008597063,keep,,False,none,0,0.0,89.0,True,,False,False,False,False,chr15,8596956,8597205,21,1.0,False,0
 chr15_009154868,keep,,False,none,0,0.0,51.0,True,,False,False,False,False,chr15,9154692,9154941,9,1.0,False,0
@@ -2314,7 +2314,7 @@ chr15_010756276,keep,,False,none,0,0.0326,92.0,True,,False,False,False,False,chr
 chr15_010798797,keep,,False,none,0,,0.0,False,,False,False,False,False,chr15,10798754,10799003,1,1.0,False,0
 chr15_010929828,keep,,False,none,0,0.0,73.0,True,,False,False,False,False,chr15,10929775,10930024,26,1.0,False,0
 chr15_010990214,keep,,False,none,0,0.0,82.0,True,,False,False,False,False,chr15,10990109,10990358,3,1.0,False,1
-chr15_011204430,exclude,multicopy,True,samples_only,1,0.2857,154.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr15,11204396,11204645,52,0.788,False,1
+chr15_011204430,exclude,multicopy,True,samples_only,1,0.2857,154.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr15,11204396,11204645,52,0.788,False,1
 chr15_011280856,keep,,False,none,0,0.0,81.0,True,,False,False,False,False,chr15,11280776,11281025,18,1.0,False,0
 chr15_011317609,keep,,False,none,0,0.0,68.0,True,,False,False,False,False,chr15,11317441,11317690,10,1.0,False,0
 chr15_011421962,keep,,False,none,0,0.0,86.0,True,,False,False,False,False,chr15,11421760,11422009,6,1.0,False,0
@@ -2326,7 +2326,7 @@ chr15_012097279,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr15,
 chr15_012253302,keep,,False,none,0,0.0,117.0,True,,False,False,False,False,chr15,12253133,12253382,17,1.0,False,0
 chr15_012479000,keep,,False,none,0,0.0,72.0,True,,False,False,False,False,chr15,12478785,12479034,14,1.0,False,0
 chr15_012643539,keep,,False,none,0,0.0,139.0,True,,False,False,False,False,chr15,12643366,12643615,51,1.0,False,1
-chr15_012819889,exclude,multicopy,True,samples_only,3,0.6702,94.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr15,12819794,12820043,231,0.013,False,0
+chr15_012819889,exclude,multicopy,True,samples_only,3,0.6702,94.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr15,12819794,12820043,231,0.013,False,0
 chr15_012844484,keep,,False,none,1,0.02,50.0,True,,False,False,False,False,chr15,12844312,12844561,16,0.938,False,1
 chr15_012992407,keep,,False,none,0,,0.0,False,,False,False,False,False,chr15,12992198,12992447,34,1.0,False,0
 chr15_013063098,keep,,False,none,0,0.0,123.0,True,,False,False,False,False,chr15,13063053,13063302,20,1.0,False,0
@@ -2406,7 +2406,7 @@ chr16_002823671,keep,,False,none,0,0.0,98.0,True,,False,False,False,False,chr16,
 chr16_002961888,keep,,False,none,0,0.0,78.0,True,,False,False,False,False,chr16,2961709,2961958,21,1.0,False,0
 chr16_003008167,keep,,False,none,0,0.0,109.0,True,,False,False,False,False,chr16,3007977,3008226,15,1.0,False,0
 chr16_003083706,keep,,False,none,0,0.0,139.0,True,,False,False,False,False,chr16,3083601,3083850,25,0.96,False,0
-chr16_003094337,exclude,multicopy,True,samples_only,2,0.3224,152.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr16,3094283,3094532,32,0.281,False,3
+chr16_003094337,exclude,multicopy,True,samples_only,2,0.3224,152.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr16,3094283,3094532,32,0.281,False,3
 chr16_003142538,keep,,False,none,0,0.0341,88.0,True,,False,False,False,False,chr16,3142363,3142612,11,1.0,False,0
 chr16_003331513,keep,,False,none,0,0.0,43.0,False,,False,False,False,False,chr16,3331447,3331696,28,1.0,False,0
 chr16_004758094,keep,,False,none,0,0.0,114.0,True,,False,False,False,False,chr16,4758064,4758313,21,1.0,False,0
@@ -2432,7 +2432,7 @@ chr16_007742805,keep,,False,none,0,0.0,107.0,True,,False,False,False,False,chr16
 chr16_007777017,keep,,False,none,0,,0.0,False,,False,False,False,False,chr16,7776969,7777218,0,,False,0
 chr16_007931251,keep,,False,none,0,0.0,36.0,False,,False,False,False,False,chr16,7931161,7931410,12,1.0,False,19
 chr16_008002415,keep,,False,none,0,0.0,42.0,False,,False,False,False,False,chr16,8002311,8002560,8,1.0,False,0
-chr16_008309908,exclude,multicopy,True,samples_only,4,0.7975,158.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr16,8309800,8310049,158,0.361,False,8
+chr16_008309908,exclude,multicopy,True,samples_only,4,0.7975,158.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr16,8309800,8310049,158,0.361,False,8
 chr16_008737540,keep,,False,none,0,0.0,33.0,False,,False,False,False,False,chr16,8737358,8737607,15,1.0,False,0
 chr16_008774716,keep,,False,none,0,0.0286,140.0,True,,False,False,False,False,chr16,8774531,8774780,36,1.0,False,0
 chr16_008776366,keep,,False,none,0,0.0,134.0,True,,False,False,False,False,chr16,8776290,8776539,16,1.0,False,0
@@ -2445,12 +2445,12 @@ chr16_009754506,keep,,False,none,0,0.0,139.0,True,,False,False,False,False,chr16
 chr16_009760789,keep,,False,none,0,0.0,114.0,True,,False,False,False,False,chr16,9760686,9760935,24,1.0,False,0
 chr16_010189583,keep,,False,none,0,0.0244,41.0,False,,False,False,False,False,chr16,10189533,10189782,20,1.0,False,0
 chr16_010373116,keep,,False,none,0,0.2206,68.0,True,,False,False,False,False,chr16,10372929,10373178,69,1.0,False,0
-chr16_010451318,exclude,multicopy,True,samples_only,0,0.3235,68.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr16,10451123,10451372,16,1.0,False,0
+chr16_010451318,exclude,multicopy,True,samples_only,0,0.3235,68.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr16,10451123,10451372,16,1.0,False,0
 chr16_010663344,keep,,False,none,0,0.0,45.0,False,,False,False,False,False,chr16,10663144,10663393,6,1.0,False,1
 chr16_010733978,keep,,False,none,0,0.0,11.0,False,,False,False,False,False,chr16,10733871,10734120,18,1.0,False,3
 chr16_010767106,keep,,False,none,1,0.0,64.0,True,,False,False,False,False,chr16,10767054,10767303,32,0.281,False,1
 chr16_011006276,keep,,False,none,0,0.0,46.0,False,,False,False,False,False,chr16,11006197,11006446,10,1.0,False,0
-chr16_011128701,exclude,multicopy,True,samples_only,2,0.6014,143.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr16,11128551,11128800,62,0.274,False,2
+chr16_011128701,exclude,multicopy,True,samples_only,2,0.6014,143.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr16,11128551,11128800,62,0.274,False,2
 chr16_011154462,keep,,False,none,0,0.0,18.0,False,,False,False,False,False,chr16,11154244,11154493,1,1.0,False,0
 chr16_012037326,keep,,False,none,0,0.0458,153.0,True,,False,False,False,False,chr16,12037300,12037549,17,1.0,False,0
 chr16_012048426,keep,,False,none,0,0.0,80.0,True,,False,False,False,False,chr16,12048382,12048631,13,1.0,False,0
@@ -2464,7 +2464,7 @@ chr16_013500244,keep,,False,none,0,0.0,3.0,False,,False,False,False,False,chr16,
 chr16_013647716,keep,,False,none,0,0.0,96.0,True,,False,False,False,False,chr16,13647644,13647893,24,1.0,False,0
 chr16_013690032,keep,,False,none,2,0.2197,132.0,True,,False,False,False,False,chr16,13689964,13690213,40,0.625,False,2
 chr16_013727935,keep,,False,none,0,0.0,50.0,True,,False,False,False,False,chr16,13727894,13728143,10,1.0,False,0
-chr16_014025282,exclude,multicopy,True,both,8,0.4,70.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr16,14025195,14025444,55,0.527,False,31
+chr16_014025282,exclude,multicopy,True,both,8,0.4,70.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr16,14025195,14025444,55,0.527,False,31
 chr16_014056614,keep,,False,none,0,0.0,78.0,True,,False,False,False,False,chr16,14056416,14056665,13,1.0,False,0
 chr16_014680102,keep,,False,none,0,0.0,80.0,True,,False,False,False,False,chr16,14679906,14680155,12,1.0,False,0
 chr16_014753974,keep,,False,none,0,0.0,123.0,True,,False,False,False,False,chr16,14753866,14754115,21,1.0,False,0
@@ -2517,7 +2517,7 @@ chr16_021194781,keep,,False,none,0,0.0,49.0,False,,False,False,False,False,chr16
 chr16_022176473,keep,,False,none,0,0.0,64.0,True,,False,False,False,False,chr16,22176378,22176627,13,1.0,False,0
 chr16_022246438,keep,,False,none,0,,0.0,False,,False,False,False,False,chr16,22246348,22246597,22,1.0,False,0
 chr16_022297584,keep,,False,none,0,0.0,117.0,True,,False,False,False,False,chr16,22297547,22297796,13,1.0,False,0
-chr16_022639149,exclude,multicopy,True,samples_only,1,0.4394,132.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr16,22638975,22639224,27,0.778,False,1
+chr16_022639149,exclude,multicopy,True,samples_only,1,0.4394,132.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr16,22638975,22639224,27,0.778,False,1
 chr16_022661385,keep,,False,none,0,0.0,98.0,True,,False,False,False,False,chr16,22661343,22661592,19,1.0,False,0
 chr16_022676335,keep,,False,none,0,0.0,17.0,False,,False,False,False,False,chr16,22676171,22676420,13,1.0,False,0
 chr16_022803843,keep,,False,none,0,0.0,62.0,True,,False,False,False,False,chr16,22803804,22804053,9,1.0,False,0
@@ -2548,7 +2548,7 @@ chr17_001635955,keep,,False,none,0,0.0,109.0,True,,False,False,False,False,chr17
 chr17_001756413,keep,,False,none,0,0.0,113.0,True,,False,False,False,False,chr17,1756272,1756521,13,1.0,False,0
 chr17_002056235,keep,,False,none,0,0.0156,64.0,True,,False,False,False,False,chr17,2056189,2056438,19,1.0,False,0
 chr17_002143684,keep,,False,none,0,0.0,107.0,True,,False,False,False,False,chr17,2143541,2143790,13,1.0,False,0
-chr17_002222590,exclude,multicopy,True,samples_only,1,0.8302,159.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr17,2222501,2222750,106,0.83,False,4
+chr17_002222590,exclude,multicopy,True,samples_only,1,0.8302,159.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr17,2222501,2222750,106,0.83,False,4
 chr17_002297535,keep,,False,none,0,0.0,54.0,True,,False,False,False,False,chr17,2297504,2297753,15,1.0,False,0
 chr17_002331396,keep,,False,none,0,0.0,123.0,True,,False,False,False,False,chr17,2331360,2331609,27,1.0,False,8
 chr17_002511343,keep,,False,none,0,0.0,130.0,True,,False,False,False,False,chr17,2511314,2511563,6,1.0,False,0
@@ -2707,7 +2707,7 @@ chr18_004428213,keep,,False,none,0,0.0,113.0,True,,False,False,False,False,chr18
 chr18_004713478,keep,,False,none,0,0.0,137.0,True,,False,False,False,False,chr18,4713294,4713543,13,1.0,False,0
 chr18_004792646,keep,,False,none,0,0.0,95.0,True,,False,False,False,False,chr18,4792615,4792864,14,1.0,False,0
 chr18_004882644,keep,,False,none,0,0.0667,60.0,True,,False,False,False,False,chr18,4882601,4882850,19,1.0,False,0
-chr18_005104642,exclude,multicopy,True,samples_only,2,0.2773,119.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr18,5104560,5104809,41,0.683,False,4
+chr18_005104642,exclude,multicopy,True,samples_only,2,0.2773,119.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr18,5104560,5104809,41,0.683,False,4
 chr18_005298133,keep,,False,none,0,0.0,100.0,True,,False,False,False,False,chr18,5297992,5298241,28,1.0,False,0
 chr18_005350367,keep,,False,none,0,0.0,96.0,True,,False,False,False,False,chr18,5350262,5350511,16,1.0,False,0
 chr18_005417166,keep,,False,none,0,0.0,62.0,True,,False,False,False,False,chr18,5417126,5417375,15,1.0,False,0
@@ -2788,10 +2788,10 @@ chr18_017368973,keep,,False,none,0,0.0,44.0,False,,False,False,False,False,chr18
 chr18_017449612,keep,,False,none,0,0.0,69.0,True,,False,False,False,False,chr18,17449548,17449797,16,1.0,False,0
 chr18_017494715,keep,,False,none,0,0.0,64.0,True,,False,False,False,False,chr18,17494519,17494768,9,1.0,False,0
 chr18_017499850,keep,,False,none,0,0.0,113.0,True,,False,False,False,False,chr18,17499709,17499958,11,1.0,False,1
-chr18_018628500,exclude,multicopy,True,samples_only,1,0.3026,76.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr18,18628315,18628564,30,0.6,False,2
-chr18_018685665,exclude,multicopy,True,samples_only,1,0.283,53.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr18,18685457,18685706,27,0.593,False,1
+chr18_018628500,exclude,multicopy,True,samples_only,1,0.3026,76.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr18,18628315,18628564,30,0.6,False,2
+chr18_018685665,exclude,multicopy,True,samples_only,1,0.283,53.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr18,18685457,18685706,27,0.593,False,1
 chr18_018749399,keep,,False,none,0,0.0,16.0,False,,False,False,False,False,chr18,18749291,18749540,2,1.0,False,0
-chr18_019490919,exclude,multicopy,True,samples_only,2,0.4558,147.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr18,19490766,19491015,35,0.629,False,0
+chr18_019490919,exclude,multicopy,True,samples_only,2,0.4558,147.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr18,19490766,19491015,35,0.629,False,0
 chr18_019605161,keep,,False,none,0,0.0476,126.0,True,,False,False,False,False,chr18,19605075,19605324,9,1.0,False,0
 chr18_019724437,keep,,False,none,0,0.0,2.0,False,,False,False,False,False,chr18,19724342,19724591,1,1.0,False,0
 chr18_019980354,keep,,False,none,0,0.0,55.0,True,,False,False,False,False,chr18,19980286,19980535,22,1.0,False,0
@@ -2813,7 +2813,7 @@ chr18_022373565,keep,,False,none,0,0.0333,120.0,True,,False,False,False,False,ch
 chr18_022656624,keep,,False,none,0,0.0,72.0,True,,False,False,False,False,chr18,22656528,22656777,12,1.0,False,0
 chr18_022829383,keep,,False,none,0,0.0,35.0,False,,False,False,False,False,chr18,22829183,22829432,13,1.0,False,0
 chr18_022925138,keep,,False,none,0,0.0,59.0,True,,False,False,False,False,chr18,22925043,22925292,8,1.0,False,0
-chr18_023283494,exclude,multicopy,True,samples_only,1,0.4151,159.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr18,23283411,23283660,41,0.512,False,1
+chr18_023283494,exclude,multicopy,True,samples_only,1,0.4151,159.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr18,23283411,23283660,41,0.512,False,1
 chr18_023464334,keep,,False,none,0,0.0,136.0,True,,False,False,False,False,chr18,23464289,23464538,12,1.0,False,1
 chr18_023786823,keep,,False,none,0,0.0,58.0,True,,False,False,False,False,chr18,23786677,23786926,18,1.0,False,0
 chr18_023800006,keep,,False,none,0,0.0,77.0,True,,False,False,False,False,chr18,23799798,23800047,15,1.0,False,0
@@ -2825,9 +2825,9 @@ chr18_024308199,keep,,False,none,0,0.0,153.0,True,,False,False,False,False,chr18
 chr18_024403455,keep,,False,none,0,0.0,90.0,True,,False,False,False,False,chr18,24403245,24403494,20,1.0,False,0
 chr18_024506871,keep,,False,none,0,0.0,38.0,False,,False,False,False,False,chr18,24506660,24506909,9,1.0,False,0
 chr18_024735847,keep,,False,none,0,0.0426,47.0,False,,False,False,False,False,chr18,24735814,24736063,13,1.0,False,0
-chr18_024904080,exclude,multicopy,True,samples_only,1,0.4183,153.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr18,24904048,24904297,32,0.625,False,2
-chr18_025190527,exclude,multicopy,True,both,16,0.5075,67.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr18,25190496,25190745,34,0.059,False,5
-chr18_025527644,exclude,multicopy,True,samples_only,1,0.5714,77.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr18,25527608,25527857,45,0.844,False,0
+chr18_024904080,exclude,multicopy,True,samples_only,1,0.4183,153.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr18,24904048,24904297,32,0.625,False,2
+chr18_025190527,exclude,multicopy,True,both,16,0.5075,67.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr18,25190496,25190745,34,0.059,False,5
+chr18_025527644,exclude,multicopy,True,samples_only,1,0.5714,77.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr18,25527608,25527857,45,0.844,False,0
 chr18_025655357,keep,,False,none,2,0.0,39.0,False,,False,False,False,False,chr18,25655298,25655547,13,0.692,False,24
 chr18_025775881,keep,,False,none,0,0.0,55.0,True,,False,False,False,False,chr18,25775704,25775953,12,1.0,False,1
 chr18_026128760,keep,,False,none,0,0.1807,83.0,True,,False,False,False,False,chr18,26128577,26128826,34,1.0,False,0
@@ -2849,7 +2849,7 @@ chr18_028307708,keep,,False,none,0,0.0,105.0,True,,False,False,False,False,chr18
 chr18_028459581,keep,,False,none,0,0.0584,137.0,True,,False,False,False,False,chr18,28459422,28459671,35,1.0,False,0
 chr18_028605252,keep,,False,none,0,0.0,79.0,True,,False,False,False,False,chr18,28605156,28605405,23,1.0,False,0
 chr18_028615533,keep,,False,none,0,0.0,89.0,True,,False,False,False,False,chr18,28615378,28615627,23,1.0,False,0
-chr18_028674224,exclude,multicopy,True,samples_only,2,0.5938,160.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr18,28674182,28674431,27,0.519,False,2
+chr18_028674224,exclude,multicopy,True,samples_only,2,0.5938,160.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr18,28674182,28674431,27,0.519,False,2
 chr18_029073408,keep,,False,none,0,0.0149,134.0,True,,False,False,False,False,chr18,29073337,29073586,17,1.0,False,0
 chr18_029355510,keep,,False,none,0,0.0,77.0,True,,False,False,False,False,chr18,29355439,29355688,11,1.0,False,0
 chr18_029475543,keep,,False,none,0,0.0,52.0,True,,False,False,False,False,chr18,29475328,29475577,27,1.0,False,0
@@ -2869,7 +2869,7 @@ chr18_032659572,keep,,False,none,1,0.0,134.0,True,,False,False,False,False,chr18
 chr18_032806383,keep,,False,none,0,0.0,91.0,True,,False,False,False,False,chr18,32806319,32806568,19,1.0,False,0
 chr18_032845369,keep,,False,none,0,0.0,135.0,True,,False,False,False,False,chr18,32845205,32845454,44,1.0,False,0
 chr18_032846871,keep,,False,none,0,0.0,102.0,True,,False,False,False,False,chr18,32846672,32846921,19,1.0,False,0
-chr18_032993772,exclude,multicopy,True,samples_only,4,0.4035,114.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr18,32993696,32993945,46,0.478,False,9
+chr18_032993772,exclude,multicopy,True,samples_only,4,0.4035,114.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr18,32993696,32993945,46,0.478,False,9
 chr18_033156608,keep,,False,none,0,0.0,53.0,True,,False,False,False,False,chr18,33156574,33156823,10,1.0,False,0
 chr18_033335288,keep,,False,none,0,0.0,78.0,True,,False,False,False,False,chr18,33335208,33335457,12,0.917,False,0
 chr18_033417444,keep,,False,none,0,0.0,31.0,False,,False,False,False,False,chr18,33417238,33417487,15,1.0,False,0
@@ -2897,7 +2897,7 @@ chr19_002096350,keep,,False,none,0,0.0,135.0,True,,False,False,False,False,chr19
 chr19_002107413,keep,,False,none,0,0.0,99.0,True,,False,False,False,False,chr19,2107228,2107477,12,1.0,False,0
 chr19_002290491,keep,,False,none,0,0.0,60.0,True,,False,False,False,False,chr19,2290446,2290695,11,1.0,False,0
 chr19_002344417,keep,,False,none,0,0.0,72.0,True,,False,False,False,False,chr19,2344213,2344462,22,1.0,False,0
-chr19_002528698,exclude,multicopy,True,samples_only,1,0.5786,140.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr19,2528501,2528750,44,0.614,False,1
+chr19_002528698,exclude,multicopy,True,samples_only,1,0.5786,140.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr19,2528501,2528750,44,0.614,False,1
 chr19_002600280,keep,,False,none,0,0.0,130.0,True,,False,False,False,False,chr19,2600247,2600496,9,1.0,False,0
 chr19_002689600,keep,,False,none,0,0.0,81.0,True,,False,False,False,False,chr19,2689505,2689754,15,1.0,False,0
 chr19_003058790,keep,,False,none,0,0.0,65.0,True,,False,False,False,False,chr19,3058646,3058895,25,1.0,False,0
@@ -2958,14 +2958,14 @@ chr19_010724618,keep,,False,none,0,0.0684,117.0,True,,False,False,False,False,ch
 chr19_010785611,keep,,False,none,0,0.0,61.0,True,,False,False,False,False,chr19,10785411,10785660,14,1.0,False,0
 chr19_010826039,keep,,False,none,0,0.0,123.0,True,,False,False,False,False,chr19,10825983,10826232,13,1.0,False,0
 chr19_010968935,keep,,False,none,0,0.0,112.0,True,,False,False,False,False,chr19,10968717,10968966,18,1.0,False,0
-chr19_011020183,exclude,multicopy,True,samples_only,1,0.3681,144.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr19,11020034,11020283,22,0.773,False,6
+chr19_011020183,exclude,multicopy,True,samples_only,1,0.3681,144.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr19,11020034,11020283,22,0.773,False,6
 chr19_011493233,keep,,False,none,1,0.2381,105.0,True,,False,False,False,False,chr19,11493140,11493389,75,0.053,False,0
 chr19_012051948,keep,,False,none,0,0.0,2.0,False,,False,False,False,False,chr19,12051779,12052028,33,1.0,False,0
-chr19_012924133,exclude,multicopy,True,samples_only,3,0.5517,145.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr19,12923939,12924188,37,0.189,False,3
+chr19_012924133,exclude,multicopy,True,samples_only,3,0.5517,145.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr19,12923939,12924188,37,0.189,False,3
 chr19_013001671,keep,,False,none,0,0.1236,89.0,True,,False,False,False,False,chr19,13001505,13001754,21,1.0,False,0
 chr19_013588642,keep,,False,none,0,0.1667,18.0,False,,False,False,False,False,chr19,13588574,13588823,8,1.0,False,0
 chr19_013601745,keep,,False,none,0,0.1833,60.0,True,,False,False,False,False,chr19,13601674,13601923,21,1.0,False,0
-chr19_013891511,exclude,multicopy,True,samples_only,4,0.6646,161.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr19,13891424,13891673,214,0.079,False,4
+chr19_013891511,exclude,multicopy,True,samples_only,4,0.6646,161.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr19,13891424,13891673,214,0.079,False,4
 chr19_014656836,keep,,False,none,0,0.0,130.0,True,,False,False,False,False,chr19,14656734,14656983,34,1.0,False,0
 chr19_014668351,keep,,False,none,0,0.0,124.0,True,,False,False,False,False,chr19,14668192,14668441,15,1.0,False,0
 chr19_014674811,keep,,False,none,0,0.0,58.0,True,,False,False,False,False,chr19,14674707,14674956,13,1.0,False,0
@@ -2981,7 +2981,7 @@ chr19_016203620,keep,,False,none,0,0.0,144.0,True,,False,False,False,False,chr19
 chr19_016241318,keep,,False,none,0,0.0,136.0,True,,False,False,False,False,chr19,16241275,16241524,12,1.0,False,0
 chr19_016348400,keep,,False,none,1,0.0,74.0,True,,False,False,False,False,chr19,16348201,16348450,11,0.909,False,0
 chr19_016472675,keep,,False,none,0,0.0,3.0,False,,False,False,False,False,chr19,16472512,16472761,1,1.0,False,0
-chr19_016926829,exclude,multicopy,True,both,10,0.5395,152.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-29),False,False,False,False,chr19,16926750,16926999,82,0.268,False,6
+chr19_016926829,exclude,multicopy,True,both,10,0.5395,152.0,True,grape_allele_db_v007_20261223-111832 diversity samples (2026-12-30),False,False,False,False,chr19,16926750,16926999,82,0.268,False,6
 chr19_017333814,keep,,False,none,0,,0.0,False,,False,False,False,False,chr19,17333746,17333995,2,1.0,False,0
 chr19_017400202,keep,,False,none,0,0.0,28.0,False,,False,False,False,False,chr19,17400156,17400405,20,1.0,False,0
 chr19_017434831,keep,,False,none,0,,0.0,False,,False,False,False,False,chr19,17434633,17434882,0,,False,0

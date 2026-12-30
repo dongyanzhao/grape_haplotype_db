@@ -1,6 +1,6 @@
 # Paralogy annotation of grape_allele_db_v007
 
-Made 2026-12-29 by `code/paralog_db_annotation.py` (dartag_crossspecies_synthesis), from ParalogApp DB placement run
+Made 2026-12-30 by `code/paralog_db_annotation.py` (dartag_crossspecies_synthesis), from ParalogApp DB placement run
 `grape_allele_db_v007_20261223-111832` and the multi-copy flag (`code/paralog_multicopy_flag.py`). Reference genome: data/reference/grape/PN40024_assembly_v2_upper_rename.fa.
 
 ## Files
