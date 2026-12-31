@@ -1,6 +1,6 @@
 # Paralogy annotation of grape_allele_db_v007
 
-Made 2026-12-30 by `code/paralog_db_annotation.py` (dartag_crossspecies_synthesis), from ParalogApp DB placement run
+Made 2026-12-31 by `code/paralog_db_annotation.py` (dartag_crossspecies_synthesis), from ParalogApp DB placement run
 `grape_allele_db_v007_20261223-111832` and the multi-copy flag (`code/paralog_multicopy_flag.py`). Reference genome: data/reference/grape/PN40024_assembly_v2_upper_rename.fa.
 
 ## Files
@@ -49,7 +49,10 @@ keep_alleles = set(a.loc[a.recommended_use == "keep", "AlleleID"])
 - `best_site` (chrom:start-end:strand), `best_site_is_target`, `best_edits`: best genome site and its edits.
 - `offtarget_arms_could_bind`, `offtarget_min_arm_edits`: probe-arm check at the competing site.
 - `gapfill_len`: length of the gap-fill placed (probe arms removed).
-- `progeny_call`: how the allele is inherited in this study's mapping progeny (run grape_DG25_all_tags_MADC_flipRefAlt_snpID_rename_inherit_20261230-014226): `consistent` with one locus,
+- `gapfill_id`: the allele ID that stands for all IDs of the marker with this same gap-fill. IDs with one gapfill_id differ only
+  in the probe arms (degenerate arm bases, synthesis), not in the sample's DNA: sum their reads before counting alleles or
+  calling genotypes.
+- `progeny_call`: how the allele is inherited in this study's mapping progeny (run grape_DG25_all_tags_MADC_flipRefAlt_snpID_rename_inherit_20261231-012421): `consistent` with one locus,
   `paralog_like` (an extra copy beyond the ploidy), `excess_tied`, `non_mendelian`, or `uninformative` (absent from the family,
   too rare or too few progeny). Empty when the panel has no family.
 - `progeny_paralog_like`: `progeny_call` is `paralog_like`. A sensitivity flag: `recommended_use` does not take it into account,
